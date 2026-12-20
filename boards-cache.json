@@ -24,13 +24,13 @@
   "status": "found",
   "url": "https://www.agnicoeagle.com/English/careers/overview/default.aspx",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:46.900Z"
+  "checked": "2026-12-20T15:41:23.179Z"
  },
  "Zymeworks": {
   "status": "found",
   "url": "https://ats.rippling.com/en-CA/zymeworks-careers/jobs",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:31.100Z"
+  "checked": "2026-12-20T15:42:45.102Z"
  },
  "Université Laval": {
   "status": "check_page",
@@ -50,7 +50,7 @@
   "status": "found",
   "url": "https://careers.smartrecruiters.com/Videotron",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:29.918Z"
+  "checked": "2026-12-20T15:41:59.336Z"
  },
  "Qikiqtaaluk Corporation": {
   "status": "not_found",
@@ -63,7 +63,7 @@
   "status": "found",
   "url": "https://hollandcollege.com/student-experience/campus-life/student-jobs/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:57.604Z"
+  "checked": "2026-12-20T15:42:06.070Z"
  },
  "UNI Financial Cooperation": {
   "status": "check_page",
@@ -76,7 +76,7 @@
   "status": "found",
   "url": "https://careers.coastcapitalsavings.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:26.850Z"
+  "checked": "2026-12-20T15:41:58.325Z"
  },
  "Bank of China (Canada)": {
   "status": "check_page",
@@ -89,7 +89,7 @@
   "status": "found",
   "url": "https://fa-esfc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:08.737Z"
+  "checked": "2026-12-20T15:42:03.623Z"
  },
  "CAAT Pension Plan": {
   "status": "not_found",
@@ -123,7 +123,7 @@
   "status": "found",
   "url": "https://www.mondelezinternational.com/careers/jobs/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:32.993Z"
+  "checked": "2026-12-20T15:41:35.834Z"
  },
  "Inovia Capital": {
   "status": "not_found",
@@ -143,7 +143,7 @@
   "status": "found",
   "url": "https://careers.westinghousenuclear.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:34.745Z"
+  "checked": "2026-12-20T15:41:51.493Z"
  },
  "Purdys Chocolatier": {
   "status": "not_found",
@@ -198,24 +198,24 @@
   "status": "found",
   "url": "https://jobs.jobvite.com/kaltire/jobs",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:03.327Z"
+  "checked": "2026-12-20T15:42:12.617Z"
  },
  "Barry Callebaut Canada": {
   "status": "found",
   "url": "https://jobs.barry-callebaut.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:33.527Z"
+  "checked": "2026-12-20T15:41:45.770Z"
  },
  "BC Housing": {
   "status": "found",
   "url": "https://www.bchousing.org/careers",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:03.925Z"
+  "checked": "2026-12-20T15:42:07.081Z"
  },
  "Ontario Health atHome": {
   "status": "retry",
   "site": "https://www.ontariohealthathome.ca/",
-  "checked": "2026-12-19T15:29:17.502Z"
+  "checked": "2026-12-20T15:42:42.693Z"
  },
  "City of Prince Albert": {
   "status": "check_page",
@@ -250,7 +250,7 @@
   "url": "https://careers.cognizant.com/global-en/jobs/",
   "via": "careers page found from the website",
   "site": "https://www.cognizant.com",
-  "checked": "2026-12-19T15:28:36.438Z"
+  "checked": "2026-12-20T15:42:24.780Z"
  },
  "CIRA": {
   "status": "not_found",
@@ -263,26 +263,26 @@
   "status": "found",
   "url": "https://jobs.nshealth.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:47.659Z"
+  "checked": "2026-12-20T15:41:47.432Z"
  },
  "Halton Healthcare": {
   "status": "found",
   "url": "https://careers.smartrecruiters.com/HaltonHealthcare1",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:45.613Z"
+  "checked": "2026-12-20T15:41:43.317Z"
  },
  "EXL Canada": {
   "status": "found",
   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:30:35.217Z"
+  "checked": "2026-12-20T15:43:33.514Z"
  },
  "Softchoice": {
   "status": "found",
   "url": "https://careers.softchoice.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.softchoice.com/",
-  "checked": "2026-12-19T15:29:07.058Z"
+  "checked": "2026-12-20T15:42:14.344Z"
  },
  "Aird & Berlis": {
   "status": "not_found",
@@ -337,7 +337,7 @@
   "status": "found",
   "url": "https://ivanhoemines.simplify.hr/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:53.454Z"
+  "checked": "2026-12-20T15:42:26.683Z"
  },
  "Gildan Activewear": {
   "status": "check_page",
@@ -378,7 +378,7 @@
   "status": "found",
   "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=46&org=CATSA",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:01.409Z"
+  "checked": "2026-12-20T15:41:56.251Z"
  },
  "Cox": {
   "status": "not_found",
@@ -391,7 +391,7 @@
   "status": "found",
   "url": "https://www.capilanou.ca/admissions/apply-to-capu/apply-now/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:48.501Z"
+  "checked": "2026-12-20T15:42:28.522Z"
  },
  "Université Sainte-Anne": {
   "status": "not_found",
@@ -425,7 +425,7 @@
   "status": "found",
   "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=42&org=SENECOLL4",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:48.810Z"
+  "checked": "2026-12-20T15:42:37.779Z"
  },
  "Tyk": {
   "status": "not_found",
@@ -438,7 +438,7 @@
   "status": "found",
   "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/jobSearch?org=DNQV4N&cws=37",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:25.612Z"
+  "checked": "2026-12-20T15:42:13.664Z"
  },
  "Vidyard": {
   "status": "check_page",
@@ -458,7 +458,7 @@
   "status": "found",
   "url": "https://fa-epmd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:31.317Z"
+  "checked": "2026-12-20T15:41:39.704Z"
  },
  "Aviva Canada": {
   "status": "check_page",
@@ -485,13 +485,13 @@
   "status": "found",
   "url": "https://www.ballard.com/careers/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:55.402Z"
+  "checked": "2026-12-20T15:41:45.691Z"
  },
  "ATB Financial": {
   "status": "found",
   "url": "https://careers.atb.com/careers?start=0&location=San+Antonio%2C+Texas%2C+US&pid=1125899907737458&sort_by=distance&filter_distance=80&filter_include_remote=1&filter_include_relocation=0",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:32.367Z"
+  "checked": "2026-12-20T15:42:11.032Z"
  },
  "Government of the Northwest Territories": {
   "status": "not_found",
@@ -504,7 +504,7 @@
   "status": "found",
   "url": "https://nlhydro.com/work-with-us/current-opportunities/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:23.225Z"
+  "checked": "2026-12-20T15:41:41.786Z"
  },
  "Empire Company (Sobeys)": {
   "status": "check_page",
@@ -517,7 +517,7 @@
   "status": "found",
   "url": "https://www.upei.ca/exed/students/employment-opportunities",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:44.825Z"
+  "checked": "2026-12-20T15:41:53.895Z"
  },
  "Université de Montréal": {
   "status": "check_page",
@@ -530,13 +530,13 @@
   "status": "found",
   "url": "https://saskenergy.wd10.myworkdayjobs.com/SaskEnergy",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:40.049Z"
+  "checked": "2026-12-20T15:41:27.559Z"
  },
  "Arctic Co-operatives": {
   "status": "found",
   "url": "https://careers.chooseyourcoop.com/job-openings-in-nwt/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:22.000Z"
+  "checked": "2026-12-20T15:42:06.492Z"
  },
  "FirstOntario Credit Union": {
   "status": "not_found",
@@ -591,7 +591,7 @@
   "status": "found",
   "url": "https://jobs.colgate.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:04.947Z"
+  "checked": "2026-12-20T15:42:09.481Z"
  },
  "RONA": {
   "status": "not_found",
@@ -604,7 +604,7 @@
   "status": "found",
   "url": "https://careers.ssense.com/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:27.596Z"
+  "checked": "2026-12-20T15:41:37.538Z"
  },
  "Deutsche Bank Canada": {
   "status": "not_found",
@@ -779,13 +779,13 @@
   "url": "https://cassels.com/careers/",
   "via": "careers page found from the website",
   "site": "https://cassels.com/",
-  "checked": "2026-12-19T15:29:03.160Z"
+  "checked": "2026-12-20T15:42:38.477Z"
  },
  "WorkSafeBC": {
   "status": "found",
   "url": "https://www.worksafebc.com/en/about-us/careers",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:44.132Z"
+  "checked": "2026-12-20T15:41:40.866Z"
  },
  "Smythe LLP": {
   "status": "not_found",
@@ -826,7 +826,7 @@
   "status": "found",
   "url": "https://careers.gibsonenergy.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:48.330Z"
+  "checked": "2026-12-20T15:42:28.775Z"
  },
  "Tridel": {
   "status": "check_page",
@@ -909,7 +909,7 @@
   "status": "found",
   "url": "https://bowvalleycollege.wd10.myworkdayjobs.com/BowValleyCollege",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:49.539Z"
+  "checked": "2026-12-20T15:42:38.033Z"
  },
  "BCIT (British Columbia Institute of Technology)": {
   "status": "check_page",
@@ -922,7 +922,7 @@
   "status": "found",
   "url": "https://www.saultcollege.ca/employment-services",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:56.211Z"
+  "checked": "2026-12-20T15:42:28.896Z"
  },
  "St. Francis Xavier University": {
   "status": "not_found",
@@ -949,7 +949,7 @@
   "status": "found",
   "url": "https://job-boards.greenhouse.io/questrade",
   "via": "job board found from the company name",
-  "checked": "2026-12-19T15:28:46.525Z"
+  "checked": "2026-12-20T15:41:53.599Z"
  },
  "Ford Motor Company of Canada": {
   "status": "not_found",
@@ -963,32 +963,32 @@
   "url": "https://jobs.gem.com/axonify",
   "via": "careers page found from the website",
   "site": "https://axonify.com/",
-  "checked": "2026-12-19T15:28:30.977Z"
+  "checked": "2026-12-20T15:41:37.790Z"
  },
  "ecobee": {
   "status": "found",
   "url": "https://careers.generac.com/en/jobs/?orderby=0&pagesize=20&page=1&radius=100&brand=ecobee",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:55.485Z"
+  "checked": "2026-12-20T15:41:31.364Z"
  },
  "Kinross Gold": {
   "status": "found",
   "url": "https://jobs.kinross.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:26.223Z"
+  "checked": "2026-12-20T15:41:42.281Z"
  },
  "Costco Canada": {
   "status": "found",
   "url": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=41&org=COSTCO\\",
   "via": "job board found from the website",
   "site": "https://www.costco.com/",
-  "checked": "2026-12-19T15:28:21.322Z"
+  "checked": "2026-12-20T15:41:40.189Z"
  },
  "Stingray Group": {
   "status": "found",
   "url": "https://jobs.stingray.com/career-opportunities/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:26.329Z"
+  "checked": "2026-12-20T15:41:36.890Z"
  },
  "Pratt & Whitney Canada": {
   "status": "not_found",
@@ -1008,7 +1008,7 @@
   "status": "found",
   "url": "https://careers-carrieres.ma.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:35.833Z"
+  "checked": "2026-12-20T15:41:41.224Z"
  },
  "University of Manitoba": {
   "status": "check_page",
@@ -1021,13 +1021,13 @@
   "status": "found",
   "url": "https://ehaa.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CNRL-Professional",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:34.966Z"
+  "checked": "2026-12-20T15:41:40.088Z"
  },
  "ICBC": {
   "status": "found",
   "url": "https://careers.icbc.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:19.449Z"
+  "checked": "2026-12-20T15:42:00.460Z"
  },
  "ivari": {
   "status": "not_found",
@@ -1040,13 +1040,13 @@
   "status": "found",
   "url": "https://job-boards.greenhouse.io/sourcegraph91",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:39.156Z"
+  "checked": "2026-12-20T15:42:03.980Z"
  },
  "ICICI Bank Canada": {
   "status": "found",
   "url": "https://www.icicibank.ca/careers",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:36.246Z"
+  "checked": "2026-12-20T15:41:38.779Z"
  },
  "Kindred Credit Union": {
   "status": "not_found",
@@ -1073,7 +1073,7 @@
   "status": "found",
   "url": "https://www.capilanou.ca/admissions/apply-to-capu/apply-now/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:29.702Z"
+  "checked": "2026-12-20T15:41:48.633Z"
  },
  "Rexall Pharmacy Group": {
   "status": "not_found",
@@ -1087,7 +1087,7 @@
   "url": "https://interfor.com/careers/job-opportunities/",
   "via": "careers page found from the website",
   "site": "https://interfor.com/",
-  "checked": "2026-12-19T15:29:00.693Z"
+  "checked": "2026-12-20T15:41:55.688Z"
  },
  "Corby Spirit and Wine": {
   "status": "not_found",
@@ -1107,7 +1107,7 @@
   "status": "found",
   "url": "https://www.swissre.com/careers/jobSearch.html",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:53.403Z"
+  "checked": "2026-12-20T15:43:07.516Z"
  },
  "Halifax Port Authority": {
   "status": "not_found",
@@ -1134,7 +1134,7 @@
   "status": "found",
   "url": "https://fa-ewde-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/fr-CA/sites/CX_1",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:46.620Z"
+  "checked": "2026-12-20T15:42:12.044Z"
  },
  "Global X Investments Canada": {
   "status": "not_found",
@@ -1168,7 +1168,7 @@
   "status": "found",
   "url": "https://www.niagaracatholic.ca/careers/teachers",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:03.662Z"
+  "checked": "2026-12-20T15:41:59.128Z"
  },
  "City of North Vancouver": {
   "status": "not_found",
@@ -1195,7 +1195,7 @@
   "status": "found",
   "url": "https://www.translink.ca/about-us/careers/skytrain-career-opportunities",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:14.467Z"
+  "checked": "2026-12-20T15:42:23.066Z"
  },
  "Société de transport de Montréal (STM)": {
   "status": "check_page",
@@ -1229,7 +1229,7 @@
   "status": "found",
   "url": "https://careers.thunderbay.ca/careers-home/jobs",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:33:12.832Z"
+  "checked": "2026-12-20T15:45:52.514Z"
  },
  "North York General Hospital": {
   "status": "check_page",
@@ -1256,7 +1256,7 @@
   "status": "found",
   "url": "https://careers.wrha.mb.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:45.264Z"
+  "checked": "2026-12-20T15:42:09.191Z"
  },
  "Queensway Carleton Hospital": {
   "status": "not_found",
@@ -1269,7 +1269,7 @@
   "status": "found",
   "url": "https://enghouse.bamboohr.com/jobs",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:46.925Z"
+  "checked": "2026-12-20T15:41:44.474Z"
  },
  "Miller Thomson": {
   "status": "not_found",
@@ -1282,7 +1282,7 @@
   "status": "found",
   "url": "https://www.teksystems.com/en/careers",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:36.714Z"
+  "checked": "2026-12-20T15:42:25.719Z"
  },
  "The Daniels Corporation": {
   "status": "not_found",
@@ -1302,7 +1302,7 @@
   "status": "found",
   "url": "https://bloomberg.avature.net/careers/SearchJobs",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:49.370Z"
+  "checked": "2026-12-20T15:42:24.334Z"
  },
  "Ryan ULC (Canada)": {
   "status": "not_found",
@@ -1364,14 +1364,14 @@
   "status": "found",
   "url": "https://centerragold.scouterecruit.net/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:49.161Z"
+  "checked": "2026-12-20T15:42:10.818Z"
  },
  "Cofense": {
   "status": "found",
   "url": "https://recruiting.ultipro.com/PHI1008PMINC/JobBoard/2bfae9ff-dc34-4867-b871-a579eae69b54",
   "via": "job board found from the website",
   "site": "https://www.cofense.com/",
-  "checked": "2026-12-19T15:29:14.953Z"
+  "checked": "2026-12-20T15:42:09.926Z"
  },
  "Sprott": {
   "status": "not_found",
@@ -1398,7 +1398,7 @@
   "status": "found",
   "url": "https://ukings.ca/campus-community/employment/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:54.262Z"
+  "checked": "2026-12-20T15:42:28.209Z"
  },
  "Hitachi Rail Canada": {
   "status": "not_found",
@@ -1449,12 +1449,6 @@
   "note": "Website too slow to search automatically - add a careers link",
   "checked": "2026-12-15T08:12:38.748Z"
  },
- "Borrowell": {
-  "status": "found",
-  "url": "https://apply.workable.com/borrowell",
-  "via": "job board found from the company name",
-  "checked": "2026-12-19T15:28:25.357Z"
- },
  "Dejero": {
   "status": "not_found",
   "url": "",
@@ -1481,7 +1475,7 @@
   "url": "https://jobs.lever.co/arcteryx.com",
   "via": "job board found from the website",
   "site": "https://arcteryx.com/us/en",
-  "checked": "2026-12-19T15:28:54.863Z"
+  "checked": "2026-12-20T15:41:45.132Z"
  },
  "Héroux-Devtek": {
   "status": "check_page",
@@ -1494,7 +1488,7 @@
   "status": "found",
   "url": "https://emplois.bnc.ca/en_CA/careers/searchjobs",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:21.704Z"
+  "checked": "2026-12-20T15:41:56.815Z"
  },
  "Symend": {
   "status": "check_page",
@@ -1514,13 +1508,13 @@
   "status": "found",
   "url": "https://www.mun.ca/hr/careers/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:28.816Z"
+  "checked": "2026-12-20T15:41:40.890Z"
  },
  "Shared Health Manitoba": {
   "status": "found",
   "url": "https://careers.wrha.mb.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:34.299Z"
+  "checked": "2026-12-20T15:41:40.593Z"
  },
  "Peoples Group": {
   "status": "not_found",
@@ -1554,13 +1548,13 @@
   "status": "found",
   "url": "https://jobs.dayforcehcm.com/affinity/CANDIDATEPORTAL",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:11.172Z"
+  "checked": "2026-12-20T15:42:43.661Z"
  },
  "Fortinet": {
   "status": "found",
   "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:02.443Z"
+  "checked": "2026-12-20T15:42:07.933Z"
  },
  "Northleaf Capital Partners": {
   "status": "not_found",
@@ -1601,13 +1595,13 @@
   "status": "found",
   "url": "https://careers.emdgroup.com/us/en/home",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:27.418Z"
+  "checked": "2026-12-20T15:41:44.221Z"
  },
  "Lockton Canada": {
   "status": "found",
   "url": "https://careers.lockton.com/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:37.588Z"
+  "checked": "2026-12-20T15:41:42.389Z"
  },
  "Jean Coutu Group": {
   "status": "not_found",
@@ -1616,17 +1610,11 @@
   "note": "Careers page not found on the website - add a careers link",
   "checked": "2026-12-15T07:50:59.806Z"
  },
- "BC Ferries": {
-  "status": "found",
-  "url": "https://bcferries-iacdzv.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
-  "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:03.430Z"
- },
  "Familiprix": {
   "status": "found",
   "url": "https://www.familiprix.com/en/jobs/search",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:00.336Z"
+  "checked": "2026-12-20T15:41:55.599Z"
  },
  "Jazz Aviation (Chorus Aviation)": {
   "status": "not_found",
@@ -1638,7 +1626,7 @@
  "Ovintiv": {
   "status": "retry",
   "site": "https://www.ovintiv.com/",
-  "checked": "2026-12-19T15:28:56.043Z"
+  "checked": "2026-12-20T15:42:19.421Z"
  },
  "ISL Engineering": {
   "status": "not_found",
@@ -1673,13 +1661,13 @@
   "url": "https://join.disneycareers.com/global/en/home",
   "via": "careers page found from the website",
   "site": "https://thewaltdisneycompany.com/",
-  "checked": "2026-12-19T15:29:02.373Z"
+  "checked": "2026-12-20T15:41:57.744Z"
  },
  "London Hydro": {
   "status": "found",
   "url": "https://careers.londonhydro.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:38.960Z"
+  "checked": "2026-12-20T15:42:10.889Z"
  },
  "CPA Ontario": {
   "status": "not_found",
@@ -1699,13 +1687,13 @@
   "status": "found",
   "url": "https://careers.mpac.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:45.378Z"
+  "checked": "2026-12-20T15:42:25.925Z"
  },
  "Sault Area Hospital": {
   "status": "found",
   "url": "https://sah.on.ca/careers/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:05.960Z"
+  "checked": "2026-12-20T15:42:33.977Z"
  },
  "WorkSafeNB": {
   "status": "not_found",
@@ -1732,13 +1720,13 @@
   "status": "found",
   "url": "https://www.brantford.ca/your-government/careers/current-opportunities/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:36.171Z"
+  "checked": "2026-12-20T15:42:23.997Z"
  },
  "City of London": {
   "status": "found",
   "url": "https://careers.london.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:42.763Z"
+  "checked": "2026-12-20T15:42:20.325Z"
  },
  "CHUM (Centre hospitalier de l'Université de Montréal)": {
   "status": "check_page",
@@ -1751,7 +1739,7 @@
   "status": "found",
   "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:56.906Z"
+  "checked": "2026-12-20T15:43:03.980Z"
  },
  "City of Abbotsford": {
   "status": "not_found",
@@ -1771,7 +1759,7 @@
   "status": "found",
   "url": "https://wsib-iaepup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:01.300Z"
+  "checked": "2026-12-20T15:42:08.963Z"
  },
  "Tata Consultancy Services Canada": {
   "status": "not_found",
@@ -1791,7 +1779,7 @@
   "status": "found",
   "url": "https://www.dwpv.com/en/careers/career-opportunities",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:07.147Z"
+  "checked": "2026-12-20T15:42:21.548Z"
  },
  "Baker Tilly Canada": {
   "status": "not_found",
@@ -1881,7 +1869,7 @@
   "status": "found",
   "url": "https://richelieu.na.teamtailor.com/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:43.171Z"
+  "checked": "2026-12-20T15:42:27.297Z"
  },
  "Jaya Tech": {
   "status": "not_found",
@@ -1908,7 +1896,7 @@
   "status": "found",
   "url": "https://jobs.riotinto.com/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:26.558Z"
+  "checked": "2026-12-20T15:42:36.814Z"
  },
  "National Research Council Canada": {
   "status": "not_found",
@@ -1921,7 +1909,7 @@
   "status": "found",
   "url": "https://laurentian.ca/about/careers/administrative-vacancies",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:48.654Z"
+  "checked": "2026-12-20T15:42:36.330Z"
  },
  "BNP Paribas Canada": {
   "status": "not_found",
@@ -1934,7 +1922,7 @@
   "status": "found",
   "url": "https://agecare.wd10.myworkdayjobs.com/en-US/AgeCare_Careers_External",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:21.806Z"
+  "checked": "2026-12-20T15:43:09.295Z"
  },
  "Methanex": {
   "status": "not_found",
@@ -1947,13 +1935,13 @@
   "status": "found",
   "url": "https://jobs.yrp.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:41.285Z"
+  "checked": "2026-12-20T15:42:12.250Z"
  },
  "Centennial College": {
   "status": "found",
   "url": "https://centennial.njoyn.com/CL3/xweb/Xweb.asp?tbtoken=YV9YSh8XCBp7E3B2RSciCFM7cG1EcCJVdkhYWl1%2BExZcX0oYW0RpexEHdAkbURNaS3cqWA%3D%3D&chk=ZVpaShw%3D&page=joblisting&CLID=56827",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:18.224Z"
+  "checked": "2026-12-20T15:42:32.527Z"
  },
  "New Brunswick Community College (NBCC)": {
   "status": "not_found",
@@ -1987,7 +1975,7 @@
   "status": "found",
   "url": "https://careers.niagarahealth.on.ca/erecruit/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:30.446Z"
+  "checked": "2026-12-20T15:41:24.256Z"
  },
  "Alimentation Couche-Tard": {
   "status": "not_found",
@@ -2035,7 +2023,7 @@
   "status": "found",
   "url": "https://careers.pembina.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:29.662Z"
+  "checked": "2026-12-20T15:41:38.535Z"
  },
  "Stantec": {
   "status": "not_found",
@@ -2048,7 +2036,7 @@
   "status": "found",
   "url": "https://jobs.novascotia.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:41.121Z"
+  "checked": "2026-12-20T15:41:29.294Z"
  },
  "SBI Canada Bank": {
   "status": "not_found",
@@ -2068,13 +2056,13 @@
   "status": "found",
   "url": "https://careers.societegenerale.com/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:57.859Z"
+  "checked": "2026-12-20T15:41:30.167Z"
  },
  "Government of Manitoba": {
   "status": "found",
   "url": "https://www.jobbank.gc.ca/findajob/resources",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:26.924Z"
+  "checked": "2026-12-20T15:41:43.648Z"
  },
  "Aritzia": {
   "status": "not_found",
@@ -2107,7 +2095,7 @@
  "PC Financial": {
   "status": "retry",
   "site": "https://www.pcfinancial.ca/en/",
-  "checked": "2026-12-19T15:28:48.631Z"
+  "checked": "2026-12-20T15:42:16.694Z"
  },
  "Sydney Credit Union": {
   "status": "not_found",
@@ -2120,7 +2108,7 @@
   "status": "found",
   "url": "https://www.yukonu.ca/about-us/careers/current-opportunities",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:33.302Z"
+  "checked": "2026-12-20T15:42:01.985Z"
  },
  "Digital Commerce Bank": {
   "status": "not_found",
@@ -2182,7 +2170,7 @@
   "status": "found",
   "url": "https://careers.bhp.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:02.898Z"
+  "checked": "2026-12-20T15:41:38.731Z"
  },
  "Pattison Group": {
   "status": "not_found",
@@ -2252,19 +2240,19 @@
   "url": "https://careers.primarycarealberta.ca/",
   "via": "careers page found from the website",
   "site": "https://www.primarycarealberta.ca/",
-  "checked": "2026-12-19T15:28:45.790Z"
+  "checked": "2026-12-20T15:41:41.063Z"
  },
  "Ontario Medical Association": {
   "status": "found",
   "url": "https://www.oma.org/about-the-oma/careers/job-postings/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:43.896Z"
+  "checked": "2026-12-20T15:42:16.187Z"
  },
  "Bell Textron Canada": {
   "status": "found",
   "url": "https://textron.taleo.net/careersection/bell/jobsearch.ftl?lang=en",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:37.441Z"
+  "checked": "2026-12-20T15:41:38.578Z"
  },
  "Saskatchewan Research Council": {
   "status": "not_found",
@@ -2313,7 +2301,7 @@
   "url": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/jobSearch?org=GRANTTHORNTON&cws=57",
   "via": "job board found from the website",
   "site": "https://www.doanegrantthornton.ca/",
-  "checked": "2026-12-19T15:29:11.623Z"
+  "checked": "2026-12-20T15:42:24.775Z"
  },
  "City of Belleville": {
   "status": "not_found",
@@ -2326,19 +2314,19 @@
   "status": "found",
   "url": "https://careers.wipro.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:53.719Z"
+  "checked": "2026-12-20T15:41:53.460Z"
  },
  "Toronto Community Housing": {
   "status": "found",
   "url": "https://jobs.dayforcehcm.com/tch/careers",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:07.714Z"
+  "checked": "2026-12-20T15:41:58.917Z"
  },
  "Alcohol and Gaming Commission of Ontario": {
   "status": "found",
   "url": "https://jobs.dayforcehcm.com/agco/CANDIDATEPORTAL",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:49.540Z"
+  "checked": "2026-12-20T15:42:09.616Z"
  },
  "Altis Recruitment": {
   "status": "not_found",
@@ -2366,13 +2354,13 @@
   "url": "https://jobs.dayforcehcm.com/pivotree/CANDIDATEPORTAL",
   "via": "careers page found from the website",
   "site": "https://www.pivotree.com/",
-  "checked": "2026-12-19T15:29:18.382Z"
+  "checked": "2026-12-20T15:42:24.723Z"
  },
  "Moody's Canada": {
   "status": "found",
   "url": "https://careers.moodys.com/en/search-jobs",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:46.719Z"
+  "checked": "2026-12-20T15:41:44.320Z"
  },
  "Dundee Precious Metals": {
   "status": "not_found",
@@ -2421,19 +2409,19 @@
   "url": "",
   "site": "https://www.zebra.com/",
   "note": "Careers page not found on the website - add a careers link",
-  "checked": "2026-12-13T02:02:23.307Z"
+  "checked": "2026-12-20T15:42:24.306Z"
  },
  "B2Gold": {
   "status": "found",
   "url": "https://careers.b2gold.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:44.554Z"
+  "checked": "2026-12-20T15:41:53.519Z"
  },
  "Intuit Canada": {
   "status": "found",
   "url": "https://jobs.intuit.com/search-jobs/Canada/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:37.066Z"
+  "checked": "2026-12-20T15:41:53.082Z"
  },
  "Winpak": {
   "status": "not_found",
@@ -2453,19 +2441,19 @@
   "status": "found",
   "url": "https://careers.benefactgroup.com/jobs?department=Ecclesiastical+Insurance+UK&query=",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:40.259Z"
+  "checked": "2026-12-20T15:42:18.442Z"
  },
  "Canadian Museum of History": {
   "status": "found",
   "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=CMCC&cws=54",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:48.177Z"
+  "checked": "2026-12-20T15:42:28.099Z"
  },
  "Lakehead University": {
   "status": "found",
   "url": "https://www.lakeheadu.ca/admissions",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:57.606Z"
+  "checked": "2026-12-20T15:42:17.554Z"
  },
  "Polytechnique Montréal": {
   "status": "check_page",
@@ -2478,7 +2466,7 @@
   "status": "found",
   "url": "https://careers.bcg.com/global/en/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:48.038Z"
+  "checked": "2026-12-20T15:41:48.316Z"
  },
  "Nipissing University": {
   "status": "not_found",
@@ -2491,7 +2479,7 @@
   "status": "found",
   "url": "https://langara.wd10.myworkdayjobs.com/External_Employment_Opportunities",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:46.032Z"
+  "checked": "2026-12-20T15:42:12.227Z"
  },
  "Collège Boréal": {
   "status": "not_found",
@@ -2504,7 +2492,7 @@
   "status": "found",
   "url": "https://careers.vaniercollege.qc.ca/fr_CA/annonces",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:09.937Z"
+  "checked": "2026-12-20T15:42:19.763Z"
  },
  "Collège communautaire du Nouveau-Brunswick (CCNB)": {
   "status": "not_found",
@@ -2525,13 +2513,13 @@
   "url": "https://jobs.lever.co/waveapps",
   "via": "job board found from the website",
   "site": "https://www.waveapps.com/",
-  "checked": "2026-12-19T15:28:25.052Z"
+  "checked": "2026-12-20T15:41:36.051Z"
  },
  "Apotex": {
   "status": "found",
   "url": "https://careers.apotex.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:25.569Z"
+  "checked": "2026-12-20T15:41:33.341Z"
  },
  "Mitel": {
   "status": "not_found",
@@ -2544,7 +2532,7 @@
   "status": "found",
   "url": "https://beneva.wd10.myworkdayjobs.com/en-US/BenevaSite_carriere",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:29.083Z"
+  "checked": "2026-12-20T15:41:36.530Z"
  },
  "Behaviour Interactive": {
   "status": "check_page",
@@ -2603,9 +2591,11 @@
   "checked": "2026-12-15T07:44:26.046Z"
  },
  "Fairstone Bank": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://fairstone.wd3.myworkdayjobs.com/FairstoneCareers",
+  "via": "job board found from the website",
   "site": "https://www.fairstonebank.ca/",
-  "checked": "2026-12-19T15:29:07.375Z"
+  "checked": "2026-12-20T15:46:41.769Z"
  },
  "IMP Group": {
   "status": "not_found",
@@ -2619,7 +2609,7 @@
   "url": "https://remote.com/openings",
   "via": "careers page found from the website",
   "site": "https://remote.com/",
-  "checked": "2026-12-19T15:29:19.916Z"
+  "checked": "2026-12-20T15:42:47.928Z"
  },
  "Sumitomo Mitsui Banking Corp Canada": {
   "status": "not_found",
@@ -2654,13 +2644,13 @@
   "url": "https://www.clairvest.com/careers/",
   "via": "careers page found from the website",
   "site": "https://www.clairvest.com/",
-  "checked": "2026-12-19T15:28:33.598Z"
+  "checked": "2026-12-20T15:42:08.169Z"
  },
  "Mark Anthony Group": {
   "status": "found",
   "url": "https://recruiting2.ultipro.com/MAR5000MAG/JobBoard/8febf0ae-8776-428e-b625-2faa005b7fc1",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:32.172Z"
+  "checked": "2026-12-20T15:41:31.630Z"
  },
  "Sollio Cooperative Group": {
   "status": "not_found",
@@ -2700,19 +2690,19 @@
  "belairdirect": {
   "status": "retry",
   "site": "https://www.belairdirect.com/",
-  "checked": "2026-12-19T15:29:40.472Z"
+  "checked": "2026-12-20T15:42:37.881Z"
  },
  "Innergex Renewable Energy": {
   "status": "found",
   "url": "https://fa-ewqm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:32.660Z"
+  "checked": "2026-12-20T15:41:40.059Z"
  },
  "Inter Pipeline": {
   "status": "found",
   "url": "https://iplcareers.jobs.hr.cloud.sap/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:04.427Z"
+  "checked": "2026-12-20T15:42:22.709Z"
  },
  "Smurfit Westrock Canada": {
   "status": "not_found",
@@ -2767,13 +2757,13 @@
   "status": "found",
   "url": "https://fa-erjf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:03.503Z"
+  "checked": "2026-12-20T15:41:40.752Z"
  },
  "Acute Care Alberta": {
   "status": "found",
   "url": "https://careers.acutecarealberta.ca/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:39.960Z"
+  "checked": "2026-12-20T15:42:03.224Z"
  },
  "Société de transport de Laval": {
   "status": "not_found",
@@ -2800,13 +2790,13 @@
   "status": "found",
   "url": "https://niagarafalls.wd10.myworkdayjobs.com/CNF",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:46.201Z"
+  "checked": "2026-12-20T15:41:43.018Z"
  },
  "Women's College Hospital": {
   "status": "found",
   "url": "https://jobs.dayforcehcm.com/wch/CANDIDATEPORTAL",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:25.493Z"
+  "checked": "2026-12-20T15:43:55.844Z"
  },
  "Newfoundland and Labrador Liquor Corporation": {
   "status": "not_found",
@@ -2833,7 +2823,7 @@
   "status": "found",
   "url": "https://careers.islandhealth.ca/apply-now/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:59.752Z"
+  "checked": "2026-12-20T15:41:44.019Z"
  },
  "MaRS Discovery District": {
   "status": "not_found",
@@ -2847,13 +2837,13 @@
   "url": "https://jobs.volaris.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.volaris.com/",
-  "checked": "2026-12-19T15:28:48.024Z"
+  "checked": "2026-12-20T15:42:24.413Z"
  },
  "Town of Whitby": {
   "status": "found",
   "url": "https://whitby.wd10.myworkdayjobs.com/EXT",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:04.584Z"
+  "checked": "2026-12-20T15:42:10.619Z"
  },
  "Abacus Data": {
   "status": "not_found",
@@ -2978,19 +2968,19 @@
   "status": "found",
   "url": "https://bci.wd10.myworkdayjobs.com/BCI_Careers",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:44.412Z"
+  "checked": "2026-12-20T15:42:28.374Z"
  },
  "Hiive": {
   "status": "found",
   "url": "https://jobs.ashbyhq.com/claritymovescapital",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:48.199Z"
+  "checked": "2026-12-20T15:42:27.782Z"
  },
  "OCAD University": {
   "status": "found",
   "url": "https://www.ocadu.ca/student-services/centre-emerging-artists-and-designers/student-and-alumni-jobs",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:08.829Z"
+  "checked": "2026-12-20T15:41:47.181Z"
  },
  "University of Winnipeg": {
   "status": "not_found",
@@ -3010,13 +3000,13 @@
   "status": "found",
   "url": "https://jobs.lever.co/okanagan",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:18.460Z"
+  "checked": "2026-12-20T15:42:10.308Z"
  },
  "Université TÉLUQ": {
   "status": "found",
   "url": "https://phh.tbe.taleo.net/phh01/ats/careers/jobSearch.jsp?org=TELUQ&cws=1",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:51.911Z"
+  "checked": "2026-12-20T15:43:00.573Z"
  },
  "MacEwan University": {
   "status": "not_found",
@@ -3043,7 +3033,7 @@
   "status": "found",
   "url": "https://gjobs.neogov.ca/careers/loyalistcollege",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:48.813Z"
+  "checked": "2026-12-20T15:42:28.670Z"
  },
  "Enbridge Gas Ontario": {
   "status": "not_found",
@@ -3070,7 +3060,7 @@
   "status": "found",
   "url": "https://careers.calian.com/careers/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:52.990Z"
+  "checked": "2026-12-20T15:42:08.767Z"
  },
  "Price Industries": {
   "status": "check_page",
@@ -3083,20 +3073,20 @@
   "status": "found",
   "url": "https://apply.workable.com/semios",
   "via": "job board found from the company name",
-  "checked": "2026-12-19T15:28:27.072Z"
+  "checked": "2026-12-20T15:42:04.753Z"
  },
  "West Fraser": {
   "status": "found",
   "url": "https://www.westfraser.com/careers/current-opportunities",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:31.055Z"
+  "checked": "2026-12-20T15:41:34.857Z"
  },
  "BioWare": {
   "status": "found",
   "url": "https://jobs.ea.com/en_US/careers",
   "via": "careers page found from the website",
   "site": "https://www.bioware.com/",
-  "checked": "2026-12-19T15:28:44.219Z"
+  "checked": "2026-12-20T15:41:31.073Z"
  },
  "Cameco": {
   "status": "check_page",
@@ -3110,7 +3100,7 @@
   "url": "https://www.maritimeelectric.com/about-us/careers/careers/",
   "via": "careers page found from the website",
   "site": "https://www.maritimeelectric.com/",
-  "checked": "2026-12-19T15:28:28.072Z"
+  "checked": "2026-12-20T15:42:05.855Z"
  },
  "First Nations Bank of Canada": {
   "status": "not_found",
@@ -3319,31 +3309,31 @@
   "status": "found",
   "url": "https://www.auditor.on.ca/careers.html",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:39.518Z"
+  "checked": "2026-12-20T15:41:40.440Z"
  },
  "Peel Regional Police": {
   "status": "found",
   "url": "https://www.peelpolice.ca/careers/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:04.232Z"
+  "checked": "2026-12-20T15:42:11.630Z"
  },
  "Waterloo Regional Police Service": {
   "status": "found",
   "url": "https://careers.regionofwaterloo.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:42.919Z"
+  "checked": "2026-12-20T15:41:50.840Z"
  },
  "City of St. Albert": {
   "status": "found",
   "url": "https://clients.njoyn.com/cl4/xweb/Xweb.asp?tbtoken=YFpaQx5QDVABZS4lLkAuJF4FMCYgY087eG0raVVZdCdMIVkNenldL0MZUTcccGAGBzAYGhJQSnhsF3U%3D&chk=ZVpaShM%3D&page=joblisting&CLID=72388",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:44.230Z"
+  "checked": "2026-12-20T15:42:16.016Z"
  },
  "City of Vancouver": {
   "status": "found",
   "url": "https://jobs.vancouver.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:41.791Z"
+  "checked": "2026-12-20T15:41:52.409Z"
  },
  "Richter": {
   "status": "not_found",
@@ -3356,13 +3346,13 @@
   "status": "found",
   "url": "https://iaemup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CAMH",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:41.752Z"
+  "checked": "2026-12-20T15:42:05.842Z"
  },
  "Lakeridge Health": {
   "status": "found",
   "url": "https://careers.lakeridgehealth.on.ca/erecruit/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:36.076Z"
+  "checked": "2026-12-20T15:41:51.843Z"
  },
  "Mu Sigma": {
   "status": "not_found",
@@ -3389,7 +3379,7 @@
   "status": "found",
   "url": "https://jobs.dayforcehcm.com/mydayforce/alljobs",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:24.721Z"
+  "checked": "2026-12-20T15:42:38.856Z"
  },
  "CBRE Canada": {
   "status": "check_page",
@@ -3409,13 +3399,13 @@
   "status": "found",
   "url": "https://careers.synopsys.com/search-jobs",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:47.912Z"
+  "checked": "2026-12-20T15:41:46.953Z"
  },
  "Interior Health": {
   "status": "found",
   "url": "https://jobs.interiorhealth.ca/?utm_source=Interior+Health&utm_medium=Careers&utm_campaign=Explore+All+Jobs",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:36.231Z"
+  "checked": "2026-12-20T15:42:23.101Z"
  },
  "London Health Sciences Centre": {
   "status": "not_found",
@@ -3456,7 +3446,7 @@
   "status": "found",
   "url": "https://www.nexgenenergy.ca/careers/home",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:23.212Z"
+  "checked": "2026-12-20T15:42:12.058Z"
  },
  "Labatt Breweries of Canada": {
   "status": "not_found",
@@ -3469,7 +3459,7 @@
   "status": "found",
   "url": "https://blgllp.wd10.myworkdayjobs.com/en-US/BLG-External",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:47.015Z"
+  "checked": "2026-12-20T15:42:22.622Z"
  },
  "Tower Research Capital Canada": {
   "status": "not_found",
@@ -3482,7 +3472,7 @@
   "status": "found",
   "url": "https://jobs.ashbyhq.com/stencil",
   "via": "job board found from the company name",
-  "checked": "2026-12-19T15:28:50.964Z"
+  "checked": "2026-12-20T15:41:58.157Z"
  },
  "Evrone": {
   "status": "not_found",
@@ -3509,7 +3499,7 @@
   "status": "found",
   "url": "https://jobs.dayforcehcm.com/superiorplus/SPCAREERS",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:13.731Z"
+  "checked": "2026-12-20T15:43:04.557Z"
  },
  "Episource": {
   "status": "not_found",
@@ -3529,13 +3519,13 @@
   "status": "found",
   "url": "https://www.twu.ca/apply-twu",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:49.606Z"
+  "checked": "2026-12-20T15:43:47.283Z"
  },
  "Selkirk College": {
   "status": "found",
   "url": "https://www.selkirk.ca/about-selkirk/careers",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:57.354Z"
+  "checked": "2026-12-20T15:42:32.094Z"
  },
  "Mohawk College": {
   "status": "not_found",
@@ -3548,7 +3538,7 @@
   "status": "found",
   "url": "https://nait.wd10.myworkdayjobs.com/NAIT_Careers",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:42.165Z"
+  "checked": "2026-12-20T15:42:12.942Z"
  },
  "Cégep de Sainte-Foy": {
   "status": "not_found",
@@ -3561,7 +3551,7 @@
   "status": "found",
   "url": "https://job-boards.greenhouse.io/onexgeneral",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:22.893Z"
+  "checked": "2026-12-20T15:41:32.578Z"
  },
  "TouchBistro": {
   "status": "check_page",
@@ -3595,7 +3585,7 @@
   "status": "found",
   "url": "https://werklundcentre.ca/our-story/who-we-are/careers-volunteers",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:56.939Z"
+  "checked": "2026-12-20T15:41:31.806Z"
  },
  "Save-On-Foods": {
   "status": "check_page",
@@ -3608,7 +3598,7 @@
   "status": "found",
   "url": "https://usask.csod.com/ux/ats/careersite/14/home?c=usask",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:40.150Z"
+  "checked": "2026-12-20T15:41:47.064Z"
  },
  "Eastlink": {
   "status": "not_found",
@@ -3635,13 +3625,13 @@
   "status": "found",
   "url": "https://cdpq.wd10.myworkdayjobs.com/fr-CA/CDPQ",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:33.765Z"
+  "checked": "2026-12-20T15:41:37.152Z"
  },
  "Bausch Health": {
   "status": "found",
   "url": "https://careers.bauschhealth.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:30.017Z"
+  "checked": "2026-12-20T15:41:35.575Z"
  },
  "Allianz Global Assistance Canada": {
   "status": "not_found",
@@ -3689,7 +3679,7 @@
   "status": "found",
   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:18.195Z"
+  "checked": "2026-12-20T15:42:24.944Z"
  },
  "Subaru Canada": {
   "status": "not_found",
@@ -3717,7 +3707,7 @@
   "url": "https://www.brightshores.ca/careers/",
   "via": "careers page found from the website",
   "site": "https://www.brightshores.ca/",
-  "checked": "2026-12-19T15:28:45.053Z"
+  "checked": "2026-12-20T15:41:59.443Z"
  },
  "Leon's Furniture": {
   "status": "not_found",
@@ -3744,26 +3734,26 @@
   "status": "found",
   "url": "https://jobs.jobvite.com/cmpa/jobs",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:03.565Z"
+  "checked": "2026-12-20T15:41:41.956Z"
  },
  "Town of Newmarket": {
   "status": "found",
   "url": "https://newmarket.hua.hrsmart.com/hr/ats/JobSearch/viewAll",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:36.422Z"
+  "checked": "2026-12-20T15:41:41.656Z"
  },
  "Ottawa-Carleton District School Board": {
   "status": "found",
   "url": "https://www.ocdsb.ca/careers/job-opportunities",
   "via": "careers page found from the website",
   "site": "http://www.ocdsb.ca",
-  "checked": "2026-12-19T15:28:43.379Z"
+  "checked": "2026-12-20T15:42:14.148Z"
  },
  "Trans Mountain": {
   "status": "found",
   "url": "https://careers.transmountain.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:39.197Z"
+  "checked": "2026-12-20T15:41:36.303Z"
  },
  "Hôtel-Dieu Shaver Health and Rehabilitation Centre": {
   "status": "not_found",
@@ -3777,7 +3767,7 @@
   "url": "https://jobs.northernhealth.ca/",
   "via": "careers page found from the website",
   "site": "https://www.northernhealth.ca/",
-  "checked": "2026-12-19T15:28:45.998Z"
+  "checked": "2026-12-20T15:41:42.113Z"
  },
  "Parker Hannifin Canada": {
   "status": "not_found",
@@ -3846,7 +3836,7 @@
   "status": "found",
   "url": "https://jobs-ca.silkroad.com/Baycrest/Careers",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:05.698Z"
+  "checked": "2026-12-20T15:42:13.510Z"
  },
  "Edmonton Police Service": {
   "status": "not_found",
@@ -3859,7 +3849,7 @@
   "status": "found",
   "url": "https://careers.adeccogroup.com/en/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B%22key%22:%22travel%22,%22value%22:%22Pontoon%22%7D]",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:06.338Z"
+  "checked": "2026-12-20T15:42:14.453Z"
  },
  "Mallette": {
   "status": "not_found",
@@ -3900,7 +3890,7 @@
   "status": "found",
   "url": "https://nrfcanada.wd10.myworkdayjobs.com/fr-CA/NRFC",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:48.109Z"
+  "checked": "2026-12-20T15:41:45.956Z"
  },
  "Birchcliff Energy": {
   "status": "not_found",
@@ -3920,7 +3910,7 @@
   "status": "found",
   "url": "https://vermilionenergy.wd10.myworkdayjobs.com/VEI_EXTERNAL",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:08.216Z"
+  "checked": "2026-12-20T15:42:25.550Z"
  },
  "Sienna Senior Living": {
   "status": "not_found",
@@ -3940,7 +3930,7 @@
   "status": "found",
   "url": "https://job-boards.greenhouse.io/wppmedia",
   "via": "job board found from the company name",
-  "checked": "2026-12-19T15:28:45.096Z"
+  "checked": "2026-12-20T15:42:02.974Z"
  },
  "Pet Valu": {
   "status": "not_found",
@@ -3974,7 +3964,7 @@
   "status": "found",
   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:54.084Z"
+  "checked": "2026-12-20T15:42:10.338Z"
  },
  "Advanis": {
   "status": "check_page",
@@ -4008,7 +3998,7 @@
   "status": "found",
   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?classificationInfos=&departments=&title=&tab=1&search=Search%20jobs&department=39&officialLanguage=&log=false&toggleLanguage=en",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:50.821Z"
+  "checked": "2026-12-20T15:42:10.079Z"
  },
  "St. Thomas University": {
   "status": "not_found",
@@ -4049,14 +4039,14 @@
   "status": "found",
   "url": "https://www.northerncollege.ca/careers/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:47.668Z"
+  "checked": "2026-12-20T15:42:13.773Z"
  },
  "Definity Financial": {
   "status": "found",
   "url": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Careers-Definity",
   "via": "job board found from the website",
   "site": "https://www.definityfinancial.com/English/overview/default.aspx",
-  "checked": "2026-12-19T15:28:27.617Z"
+  "checked": "2026-12-20T15:41:26.069Z"
  },
  "CPP Investments": {
   "status": "not_found",
@@ -4104,25 +4094,25 @@
   "status": "found",
   "url": "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:38.925Z"
+  "checked": "2026-12-20T15:42:09.286Z"
  },
  "Diavik Diamond Mine (Rio Tinto)": {
   "status": "found",
   "url": "https://jobs.riotinto.com/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:28.179Z"
+  "checked": "2026-12-20T15:41:43.045Z"
  },
  "Lightspeed Commerce": {
   "status": "found",
   "url": "https://www.lightspeedhq.com/careers/openings/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:29.422Z"
+  "checked": "2026-12-20T15:41:48.942Z"
  },
  "Reitmans": {
   "status": "found",
   "url": "https://careers.smartrecruiters.com/ReitmansCanadaLteLtd",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:43.549Z"
+  "checked": "2026-12-20T15:41:37.800Z"
  },
  "BNY Canada": {
   "status": "not_found",
@@ -4143,7 +4133,7 @@
   "url": "https://www.fortisinc.com/careers",
   "via": "careers page found from the website",
   "site": "https://www.fortisinc.com/",
-  "checked": "2026-12-19T15:28:21.139Z"
+  "checked": "2026-12-20T15:42:02.341Z"
  },
  "Cambrian Credit Union": {
   "status": "not_found",
@@ -4167,16 +4157,18 @@
   "checked": "2026-12-15T07:45:04.286Z"
  },
  "Allstate Insurance Company of Canada": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers",
+  "via": "job board found from the website",
   "site": "https://www.allstate.ca/?CID=OTC-DNSR-GR-120523&att=Canada",
-  "checked": "2026-12-19T15:29:12.057Z"
+  "checked": "2026-12-20T15:44:49.191Z"
  },
  "Edward Jones Canada": {
   "status": "found",
   "url": "https://careers.edwardjones.com/job-cart/",
   "via": "careers page found from the website",
   "site": "https://www.edwardjones.ca/ca-en",
-  "checked": "2026-12-19T15:28:39.589Z"
+  "checked": "2026-12-20T15:41:53.451Z"
  },
  "VersaBank": {
   "status": "not_found",
@@ -4197,12 +4189,14 @@
   "url": "https://kruger.wd10.myworkdayjobs.com/en-US/Kruger_Products",
   "via": "job board found from the website",
   "site": "https://www.krugerproducts.ca/en-ca",
-  "checked": "2026-12-19T15:28:41.626Z"
+  "checked": "2026-12-20T15:41:56.064Z"
  },
  "PSP Investments": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://investpsp.wd3.myworkdayjobs.com/en-US/psp_careers",
+  "via": "job board found from the website",
   "site": "https://www.investpsp.com/en/",
-  "checked": "2026-12-19T15:29:37.691Z"
+  "checked": "2026-12-20T15:44:49.895Z"
  },
  "Dow Canada": {
   "status": "not_found",
@@ -4278,13 +4272,13 @@
   "status": "found",
   "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:16.923Z"
+  "checked": "2026-12-20T15:42:20.618Z"
  },
  "Vancouver Police Department": {
   "status": "found",
   "url": "https://jobs.vancouver.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:45.340Z"
+  "checked": "2026-12-20T15:42:27.190Z"
  },
  "York Region Transit": {
   "status": "not_found",
@@ -4297,13 +4291,13 @@
   "status": "found",
   "url": "https://ontarionorthland.ca/fr/entreprise/lentreprise-avec-qui-sengage-long-terme",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:03.925Z"
+  "checked": "2026-12-20T15:42:03.307Z"
  },
  "BC Lottery Corporation (BCLC)": {
   "status": "found",
   "url": "https://careers.bclc.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:41.330Z"
+  "checked": "2026-12-20T15:42:18.671Z"
  },
  "Kriska Transportation": {
   "status": "not_found",
@@ -4393,7 +4387,7 @@
   "status": "found",
   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:33.475Z"
+  "checked": "2026-12-20T15:42:40.184Z"
  },
  "NWT Health and Social Services Authority": {
   "status": "not_found",
@@ -4462,7 +4456,7 @@
   "status": "found",
   "url": "https://fa-erjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:47.318Z"
+  "checked": "2026-12-20T15:41:51.862Z"
  },
  "Jane Street Canada": {
   "status": "not_found",
@@ -4482,31 +4476,31 @@
   "status": "found",
   "url": "https://lithiumamericas.wd108.myworkdayjobs.com/External_Careers_SG",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:38.769Z"
+  "checked": "2026-12-20T15:42:16.512Z"
  },
  "Carleton University": {
   "status": "found",
   "url": "https://carleton.ca/career/job-search/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:52.392Z"
+  "checked": "2026-12-20T15:41:59.212Z"
  },
  "Pomerleau": {
   "status": "found",
   "url": "https://jobs.pomerleau.ca/en_US/Jobs",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:48.089Z"
+  "checked": "2026-12-20T15:42:22.826Z"
  },
  "Destination Canada": {
   "status": "found",
   "url": "https://job-boards.greenhouse.io/destinationcanada",
   "via": "job board found from the company name",
-  "checked": "2026-12-19T15:28:44.719Z"
+  "checked": "2026-12-20T15:42:03.001Z"
  },
  "GHD": {
   "status": "found",
   "url": "https://careers.wella.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:46.176Z"
+  "checked": "2026-12-20T15:42:00.280Z"
  },
  "Sutherland CloudSource": {
   "status": "not_found",
@@ -4526,7 +4520,7 @@
   "status": "found",
   "url": "https://careers.arcresources.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:47.981Z"
+  "checked": "2026-12-20T15:42:28.896Z"
  },
  "5N Plus": {
   "status": "not_found",
@@ -4546,7 +4540,7 @@
   "status": "found",
   "url": "https://concordia.ab.ca/about/careers/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:18.035Z"
+  "checked": "2026-12-20T15:42:10.174Z"
  },
  "St. Clair College": {
   "status": "check_page",
@@ -4616,7 +4610,7 @@
   "url": "https://careers.cn.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.cn.ca/",
-  "checked": "2026-12-19T15:28:30.673Z"
+  "checked": "2026-12-20T15:41:36.812Z"
  },
  "Shoppers Drug Mart": {
   "status": "check_page",
@@ -4629,26 +4623,26 @@
   "status": "found",
   "url": "https://www.torontomu.ca/careers/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:31.599Z"
+  "checked": "2026-12-20T15:42:08.674Z"
  },
  "Corus Entertainment": {
   "status": "found",
   "url": "https://jobs.dayforcehcm.com/corusent/CORUS",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:41.159Z"
+  "checked": "2026-12-20T15:42:22.197Z"
  },
  "OpenText": {
   "status": "found",
   "url": "https://careers.opentext.com/us/en",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:18.934Z"
+  "checked": "2026-12-20T15:41:32.830Z"
  },
  "D-Wave Quantum": {
   "status": "found",
   "url": "https://ats.rippling.com/en-CA/d-wave-quantum/jobs",
   "via": "careers page found from the website",
   "site": "https://www.dwavequantum.com/",
-  "checked": "2026-12-19T15:29:27.771Z"
+  "checked": "2026-12-20T15:42:11.607Z"
  },
  "Bison Transport": {
   "status": "check_page",
@@ -4661,7 +4655,7 @@
   "status": "found",
   "url": "https://www.saskpower.com/careers",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:28.281Z"
+  "checked": "2026-12-20T15:42:05.927Z"
  },
  "Government of Saskatchewan": {
   "status": "check_page",
@@ -4689,7 +4683,7 @@
   "url": "https://fa-eomj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
   "via": "job board found from the website",
   "site": "https://www.trucooperativebank.ca/",
-  "checked": "2026-12-19T15:28:33.495Z"
+  "checked": "2026-12-20T15:42:03.581Z"
  },
  "University of Calgary": {
   "status": "not_found",
@@ -4737,7 +4731,7 @@
   "status": "found",
   "url": "https://www.ig.ca/en/careers",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:02.122Z"
+  "checked": "2026-12-20T15:42:21.833Z"
  },
  "Stelco": {
   "status": "not_found",
@@ -4771,13 +4765,13 @@
   "status": "found",
   "url": "https://careers.fortisalberta.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:29:04.547Z"
+  "checked": "2026-12-20T15:42:11.530Z"
  },
  "Halifax International Airport Authority": {
   "status": "found",
   "url": "https://fa-epec-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:42.629Z"
+  "checked": "2026-12-20T15:41:37.820Z"
  },
  "Premier Tech": {
   "status": "not_found",
@@ -4790,13 +4784,13 @@
   "status": "found",
   "url": "https://extendicare.wd10.myworkdayjobs.com/Paramed2023",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:51.101Z"
+  "checked": "2026-12-20T15:42:19.618Z"
  },
  "Ericsson Canada": {
   "status": "found",
   "url": "https://jobs.ericsson.com/careers?start=0&pid=563121777600931&sort_by=hot",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:42.373Z"
+  "checked": "2026-12-20T15:42:14.433Z"
  },
  "Lallemand": {
   "status": "not_found",
@@ -4816,7 +4810,7 @@
   "status": "found",
   "url": "https://prhc.wd10.myworkdayjobs.com/PRHC",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:43.330Z"
+  "checked": "2026-12-20T15:42:14.734Z"
  },
  "Ville de Trois-Rivières": {
   "status": "not_found",
@@ -4836,13 +4830,13 @@
   "status": "found",
   "url": "https://www.saanich.ca/EN/main/local-government/careers-at-saanich/current-employment-opportunities.html",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:43.823Z"
+  "checked": "2026-12-20T15:42:15.254Z"
  },
  "Regional Municipality of Wood Buffalo": {
   "status": "found",
   "url": "https://jobs.rmwb.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:34.773Z"
+  "checked": "2026-12-20T15:41:53.677Z"
  },
  "Santé Québec": {
   "status": "not_found",
@@ -4855,13 +4849,13 @@
   "status": "found",
   "url": "https://careers.mynslc.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:34.827Z"
+  "checked": "2026-12-20T15:41:51.956Z"
  },
  "John Deere Canada": {
   "status": "found",
   "url": "https://jobs.deere.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:32.496Z"
+  "checked": "2026-12-20T15:42:03.146Z"
  },
  "Efficiency Manitoba": {
   "status": "not_found",
@@ -4874,7 +4868,7 @@
   "status": "found",
   "url": "https://bluewaterhealth.ca/careers-and-volunteering/employment-opportunities/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:54.427Z"
+  "checked": "2026-12-20T15:41:54.452Z"
  },
  "William Osler Health System": {
   "status": "not_found",
@@ -4887,7 +4881,7 @@
   "status": "found",
   "url": "https://www.calgary.ca/careers.html",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:11.948Z"
+  "checked": "2026-12-20T15:43:52.267Z"
  },
  "Procom": {
   "status": "not_found",
@@ -4900,7 +4894,7 @@
   "status": "found",
   "url": "https://www.cityofkingston.ca/careers-and-volunteering/student-opportunities/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:35.311Z"
+  "checked": "2026-12-20T15:41:50.998Z"
  },
  "Town of Caledon": {
   "status": "not_found",
@@ -4927,7 +4921,7 @@
   "status": "found",
   "url": "https://www.bennettjones.com/Careers",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:06.509Z"
+  "checked": "2026-12-20T15:42:16.783Z"
  },
  "Tetra Tech Canada": {
   "status": "check_page",
@@ -5052,7 +5046,7 @@
   "status": "found",
   "url": "https://www.brandonu.ca/careerplanning/student-resources/job-search-links/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:16.714Z"
+  "checked": "2026-12-20T15:42:23.604Z"
  },
  "Thompson Rivers University": {
   "status": "not_found",
@@ -5072,19 +5066,19 @@
   "status": "found",
   "url": "https://jobs.glowinthecloud.com/rd-polytech?l=en",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:53.251Z"
+  "checked": "2026-12-20T15:42:01.573Z"
  },
  "University of Guelph": {
   "status": "found",
   "url": "https://careers.uoguelph.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
-  "checked": "2026-12-19T15:28:42.938Z"
+  "checked": "2026-12-20T15:42:14.873Z"
  },
  "St. Lawrence College": {
   "status": "found",
   "url": "https://www.stlawrencecollege.ca/about/careers-at-slc/current-job-opportunities",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:29:19.214Z"
+  "checked": "2026-12-20T15:42:11.042Z"
  },
  "Infinite Red": {
   "status": "check_page",
@@ -5104,7 +5098,7 @@
   "status": "found",
   "url": "https://www.redeemer.ca/academics/experiential-learning/career-centre/",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:28:58.354Z"
+  "checked": "2026-12-20T15:42:31.098Z"
  },
  "Red River College Polytechnic": {
   "status": "not_found",
@@ -5117,7 +5111,7 @@
   "status": "found",
   "url": "https://flemingcollege.ca/about-fleming/careers-at-fleming",
   "via": "careers page found from the website",
-  "checked": "2026-12-19T15:30:41.882Z"
+  "checked": "2026-12-20T15:44:08.462Z"
  },
  "Western University": {
   "status": "check_page",
@@ -5131,14 +5125,14 @@
   "url": "https://www.powercorporation.com/en/other/careers/",
   "via": "careers page found from the website",
   "site": "http://www.powercorporation.com",
-  "checked": "2026-12-19T15:28:20.040Z"
+  "checked": "2026-12-20T15:41:35.766Z"
  },
  "NFI Group (New Flyer)": {
   "status": "found",
   "url": "https://apply.workable.com/new-flyer",
   "via": "job board found from the website",
   "site": "https://www.newflyer.com/",
-  "checked": "2026-12-19T15:28:28.028Z"
+  "checked": "2026-12-20T15:41:35.711Z"
  },
  "SaskTel": {
   "status": "check_page",
@@ -5157,7 +5151,7 @@
  "Irving Oil": {
   "status": "retry",
   "site": "https://www.irvingoil.com/",
-  "checked": "2026-12-19T15:29:09.600Z"
+  "checked": "2026-12-20T15:42:19.973Z"
  },
  "Finning International": {
   "status": "not_found",
@@ -5234,14 +5228,14 @@
   "url": "https://ca.linkedin.com/company/pembridge-insurance-company",
   "via": "careers page found from the website",
   "site": "https://www.pembridge.com/",
-  "checked": "2026-12-19T15:28:54.018Z"
+  "checked": "2026-12-20T15:42:59.027Z"
  },
  "Canadian Blood Services": {
   "status": "found",
   "url": "https://careers.blood.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.sang.ca/",
-  "checked": "2026-12-19T15:29:01.271Z"
+  "checked": "2026-12-20T15:41:38.173Z"
  },
  "Atlantic Central": {
   "status": "check_page",
@@ -5262,7 +5256,7 @@
   "url": "https://www.rbcinsurance.com/en-ca/about/careers/",
   "via": "careers page found from the website",
   "site": "https://www.rbcinsurance.com/en-ca/personal/",
-  "checked": "2026-12-19T15:28:39.965Z"
+  "checked": "2026-12-20T15:41:30.979Z"
  },
  "Teva Canada": {
   "status": "check_page",
@@ -5290,14 +5284,14 @@
   "url": "https://jobs.lenovo.com/en_US/careers/SearchJobs/?jobRecordsPerPage=10&",
   "via": "careers page found from the website",
   "site": "https://www.lenovo.com/",
-  "checked": "2026-12-19T15:29:06.855Z"
+  "checked": "2026-12-20T15:43:08.866Z"
  },
  "Brockville General Hospital": {
   "status": "found",
   "url": "https://www.brockvillegeneralhospital.ca/careers/",
   "via": "careers page found from the website",
   "site": "https://www.brockvillegeneralhospital.ca/",
-  "checked": "2026-12-19T15:29:02.568Z"
+  "checked": "2026-12-20T15:41:39.463Z"
  },
  "Niagara Regional Police Service": {
   "status": "not_found",
@@ -5360,7 +5354,7 @@
   "url": "https://careers.brampton.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.brampton.ca/en/residents/transit",
-  "checked": "2026-12-19T15:28:35.734Z"
+  "checked": "2026-12-20T15:41:40.749Z"
  },
  "County of Wellington": {
   "status": "not_found",
@@ -5388,14 +5382,14 @@
   "url": "https://crowesoberman.bamboohr.com/careers",
   "via": "job board found from the website",
   "site": "https://www.crowe.com/ca/crowesoberman/",
-  "checked": "2026-12-19T15:28:35.434Z"
+  "checked": "2026-12-20T15:41:51.770Z"
  },
  "BC Transit": {
   "status": "found",
   "url": "https://jobs.bctransit.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.bctransit.com/",
-  "checked": "2026-12-19T15:28:34.966Z"
+  "checked": "2026-12-20T15:41:51.060Z"
  },
  "LTIMindtree Canada": {
   "status": "not_found",
@@ -5409,7 +5403,7 @@
   "url": "https://investquebec.wd10.myworkdayjobs.com/fr-CA/ext",
   "via": "job board found from the website",
   "site": "http://www.investquebec.com/",
-  "checked": "2026-12-19T15:28:45.217Z"
+  "checked": "2026-12-20T15:41:53.287Z"
  },
  "Stikeman Elliott": {
   "status": "check_page",
@@ -5423,19 +5417,19 @@
   "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers",
   "via": "job board found from the website",
   "site": "http://www.genpact.com/",
-  "checked": "2026-12-19T15:29:18.502Z"
+  "checked": "2026-12-20T15:42:17.596Z"
  },
  "IAMGOLD": {
   "status": "found",
   "url": "https://iamgold-iacezv.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "via": "job board found from the website",
   "site": "http://www.iamgold.com/",
-  "checked": "2026-12-19T15:28:51.569Z"
+  "checked": "2026-12-20T15:42:09.131Z"
  },
  "Motorola Solutions Canada": {
   "status": "retry",
   "site": "https://www.motorolasolutions.com/",
-  "checked": "2026-12-19T15:29:25.883Z"
+  "checked": "2026-12-20T15:42:55.761Z"
  },
  "JLL Canada": {
   "status": "not_found",
@@ -5452,9 +5446,11 @@
   "checked": "2026-12-15T08:04:26.731Z"
  },
  "Brookfield Infrastructure": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://brookfield.wd5.myworkdayjobs.com/brookfield",
+  "via": "job board found from the website",
   "site": "https://www.brookfield.com",
-  "checked": "2026-12-19T15:29:06.222Z"
+  "checked": "2026-12-20T15:45:28.052Z"
  },
  "Kentik Technologies Inc.": {
   "status": "not_found",
@@ -5464,9 +5460,11 @@
   "checked": "2026-12-15T08:09:31.049Z"
  },
  "LSEG (Refinitiv) Canada": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://lseg.wd3.myworkdayjobs.com/Careers",
+  "via": "job board found from the website",
   "site": "https://lseg.com/",
-  "checked": "2026-12-19T15:29:37.960Z"
+  "checked": "2026-12-20T15:42:36.102Z"
  },
  "Schneider Electric Canada": {
   "status": "not_found",
@@ -5487,7 +5485,7 @@
   "url": "https://careers.saskpolytech.ca/postings/search",
   "via": "careers page found from the website",
   "site": "http://www.saskpolytech.ca/",
-  "checked": "2026-12-19T15:28:43.275Z"
+  "checked": "2026-12-20T15:42:14.764Z"
  },
  "Canfor": {
   "status": "not_found",
@@ -5522,7 +5520,7 @@
   "url": "https://jobs.dollarama.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.dollarama.com/",
-  "checked": "2026-12-19T15:28:27.022Z"
+  "checked": "2026-12-20T15:42:08.210Z"
  },
  "WELL Health Technologies": {
   "status": "not_found",
@@ -5557,7 +5555,7 @@
   "url": "https://careers.hubspot.com/en/jobs/",
   "via": "careers page found from the website",
   "site": "http://www.hubspot.com",
-  "checked": "2026-12-19T15:28:31.541Z"
+  "checked": "2026-12-20T15:41:36.363Z"
  },
  "Vitalité Health Network": {
   "status": "check_page",
@@ -5576,21 +5574,21 @@
  "OPTrust": {
   "status": "retry",
   "site": "http://www.optrust.com/",
-  "checked": "2026-12-19T15:29:39.297Z"
+  "checked": "2026-12-20T15:42:31.616Z"
  },
  "Desjardins Insurance": {
   "status": "found",
   "url": "https://desjardins.wd10.myworkdayjobs.com/en-US/Desjardins",
   "via": "job board found from the website",
   "site": "https://www.desjardinsinsurance.com",
-  "checked": "2026-12-19T15:28:40.558Z"
+  "checked": "2026-12-20T15:42:20.915Z"
  },
  "Tangerine": {
   "status": "found",
   "url": "https://jobs.scotiabank.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.tangerine.ca/en/personal",
-  "checked": "2026-12-19T15:28:26.896Z"
+  "checked": "2026-12-20T15:41:48.782Z"
  },
  "York University": {
   "status": "check_page",
@@ -5642,11 +5640,9 @@
   "checked": "2026-12-15T07:51:01.472Z"
  },
  "Kenvue Canada": {
-  "status": "found",
-  "url": "https://kenvue.wd5.myworkdayjobs.com/en-US/kenvue",
-  "via": "job board found from the website",
+  "status": "retry",
   "site": "https://www.kenvue.com/",
-  "checked": "2026-12-19T15:29:34.064Z"
+  "checked": "2026-12-20T15:42:20.512Z"
  },
  "Toronto Region Board of Trade": {
   "status": "not_found",
@@ -5674,14 +5670,14 @@
   "url": "https://www.peelschools.org/careers/list",
   "via": "careers page found from the website",
   "site": "http://www.peelschools.org/",
-  "checked": "2026-12-19T15:29:34.521Z"
+  "checked": "2026-12-20T15:42:54.836Z"
  },
  "Gap Canada": {
   "status": "found",
   "url": "https://www.gapinc.com/en-ca/careers/old-navy-careers",
   "via": "careers page found from the website",
   "site": "https://www.gapinc.com",
-  "checked": "2026-12-19T15:28:43.592Z"
+  "checked": "2026-12-20T15:42:21.377Z"
  },
  "Parrish & Heimbecker": {
   "status": "check_page",
@@ -5702,7 +5698,7 @@
   "url": "https://careers.regionofwaterloo.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.regionofwaterloo.ca/",
-  "checked": "2026-12-19T15:28:43.462Z"
+  "checked": "2026-12-20T15:42:21.880Z"
  },
  "City of Medicine Hat": {
   "status": "not_found",
@@ -5730,14 +5726,14 @@
   "url": "https://cityofhamilton.bamboohr.com/careers",
   "via": "job board found from the website",
   "site": "https://www.hamilton.ca/HSR/",
-  "checked": "2026-12-19T15:28:41.139Z"
+  "checked": "2026-12-20T15:41:50.493Z"
  },
  "City of Edmonton": {
   "status": "found",
   "url": "https://www.edmonton.ca/city_government/jobs?utm_source=top&utm_campaign=jobs",
   "via": "careers page found from the website",
   "site": "https://www.edmonton.ca/",
-  "checked": "2026-12-19T15:28:36.369Z"
+  "checked": "2026-12-20T15:42:24.345Z"
  },
  "The Ottawa Hospital": {
   "status": "not_found",
@@ -5751,21 +5747,21 @@
   "url": "https://www.randstad.com/jobs/",
   "via": "careers page found from the website",
   "site": "https://www.randstad.com/",
-  "checked": "2026-12-19T15:28:46.650Z"
+  "checked": "2026-12-20T15:41:43.984Z"
  },
  "Mitacs": {
   "status": "found",
   "url": "https://mitacs.bamboohr.com/careers",
   "via": "job board found from the website",
   "site": "https://www.mitacs.ca/en",
-  "checked": "2026-12-19T15:29:06.362Z"
+  "checked": "2026-12-20T15:42:14.735Z"
  },
  "Mattamy Homes": {
   "status": "found",
   "url": "https://mattamyhomes.com/about/careers",
   "via": "careers page found from the website",
   "site": "https://mattamyhomes.com/",
-  "checked": "2026-12-19T15:28:42.444Z"
+  "checked": "2026-12-20T15:42:06.946Z"
  },
  "Avigilon (Motorola Solutions)": {
   "status": "not_found",
@@ -5807,7 +5803,7 @@
   "url": "https://careers.eldoradogold.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.eldoradogold.com/",
-  "checked": "2026-12-19T15:28:38.259Z"
+  "checked": "2026-12-20T15:42:18.032Z"
  },
  "NovaGold Resources": {
   "status": "not_found",
@@ -5842,7 +5838,7 @@
   "url": "https://job-boards.greenhouse.io/pingidentity",
   "via": "job board found from the website",
   "site": "https://www.pingidentity.com/",
-  "checked": "2026-12-19T15:28:42.156Z"
+  "checked": "2026-12-20T15:42:07.069Z"
  },
  "Advantage Energy": {
   "status": "not_found",
@@ -5863,21 +5859,21 @@
   "url": "https://www.ig.ca/en/careers",
   "via": "careers page found from the website",
   "site": "http://www.igmfinancial.com",
-  "checked": "2026-12-19T15:29:37.361Z"
+  "checked": "2026-12-20T15:42:53.054Z"
  },
  "Metrolinx": {
   "status": "found",
   "url": "https://ehtc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "via": "job board found from the website",
   "site": "https://www.metrolinx.com/en",
-  "checked": "2026-12-19T15:29:14.595Z"
+  "checked": "2026-12-20T15:42:02.242Z"
  },
  "South Bow": {
   "status": "found",
   "url": "https://southbow.wd10.myworkdayjobs.com/SouthBow",
   "via": "job board found from the website",
   "site": "https://www.southbow.com/",
-  "checked": "2026-12-19T15:28:51.746Z"
+  "checked": "2026-12-20T15:42:09.503Z"
  },
  "Lambton College": {
   "status": "not_found",
@@ -5933,14 +5929,14 @@
   "url": "https://jobs.lever.co/contentsquare",
   "via": "job board found from the website",
   "site": "https://www.hotjar.com",
-  "checked": "2026-12-19T15:28:22.162Z"
+  "checked": "2026-12-20T15:41:48.054Z"
  },
  "Ubisoft Montreal": {
   "status": "found",
   "url": "https://montreal.ubisoft.com/en/your-career/jobs/",
   "via": "careers page found from the website",
   "site": "https://montreal.ubisoft.com/",
-  "checked": "2026-12-19T15:28:27.536Z"
+  "checked": "2026-12-20T15:42:05.258Z"
  },
  "Government of Prince Edward Island": {
   "status": "check_page",
@@ -5968,7 +5964,7 @@
   "url": "https://central1resources.wd10.myworkdayjobs.com/Central1",
   "via": "job board found from the website",
   "site": "http://www.central1.com",
-  "checked": "2026-12-19T15:28:37.372Z"
+  "checked": "2026-12-20T15:41:42.282Z"
  },
  "MUFG Canada": {
   "status": "not_found",
@@ -5982,7 +5978,7 @@
   "url": "https://secure.collage.co/jobs/wealthonebankofcanada",
   "via": "careers page found from the website",
   "site": "https://www.wealthonebankofcanada.com",
-  "checked": "2026-12-19T15:28:38.766Z"
+  "checked": "2026-12-20T15:41:43.628Z"
  },
  "Conexus Credit Union": {
   "status": "check_page",
@@ -6017,7 +6013,7 @@
   "url": "https://jobs.smartrecruiters.com/Structube1",
   "via": "job board found from the website",
   "site": "https://www.structube.com",
-  "checked": "2026-12-19T15:28:29.226Z"
+  "checked": "2026-12-20T15:41:49.755Z"
  },
  "Raymond James Canada": {
   "status": "not_found",
@@ -6038,7 +6034,7 @@
   "url": "https://tolko.com/careers/",
   "via": "careers page found from the website",
   "site": "http://www.tolko.com",
-  "checked": "2026-12-19T15:28:36.817Z"
+  "checked": "2026-12-20T15:42:11.610Z"
  },
  "Connor, Clark & Lunn": {
   "status": "not_found",
@@ -6052,7 +6048,7 @@
   "url": "https://jobs.boehringer-ingelheim.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.boehringer-ingelheim.com/",
-  "checked": "2026-12-19T15:28:48.015Z"
+  "checked": "2026-12-20T15:42:16.572Z"
  },
  "CIBC Capital Markets": {
   "status": "not_found",
@@ -6094,14 +6090,14 @@
   "url": "https://careers.reckitt.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.reckitt.com/",
-  "checked": "2026-12-19T15:28:39.613Z"
+  "checked": "2026-12-20T15:41:43.840Z"
  },
  "Xerox Canada": {
   "status": "found",
   "url": "https://xerox.avature.net/en_US/careers",
   "via": "careers page found from the website",
   "site": "https://www.xerox.com/",
-  "checked": "2026-12-19T15:29:14.164Z"
+  "checked": "2026-12-20T15:43:27.949Z"
  },
  "Pizza Pizza": {
   "status": "not_found",
@@ -6115,14 +6111,14 @@
   "url": "https://hckz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "via": "job board found from the website",
   "site": "https://www.seaspan.com/",
-  "checked": "2026-12-19T15:28:36.728Z"
+  "checked": "2026-12-20T15:41:57.295Z"
  },
  "MiWay (City of Mississauga)": {
   "status": "found",
   "url": "https://jobs.mississauga.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.mississauga.ca/",
-  "checked": "2026-12-19T15:28:44.873Z"
+  "checked": "2026-12-20T15:42:24.532Z"
  },
  "Town of Grimsby": {
   "status": "not_found",
@@ -6157,7 +6153,7 @@
   "url": "https://careers.sysco.com/en/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B%22key%22:%22is_telecommute%22,%22value%22:%22Remote%22%7D]",
   "via": "careers page found from the website",
   "site": "https://www.sysco.com/",
-  "checked": "2026-12-19T15:28:37.727Z"
+  "checked": "2026-12-20T15:41:37.986Z"
  },
  "CHU de Québec-Université Laval": {
   "status": "not_found",
@@ -6171,14 +6167,14 @@
   "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=37&org=XNZ8Q7",
   "via": "job board found from the website",
   "site": "https://www.delta.ca/community-culture/arts-culture/tsawwassen-arts-centre",
-  "checked": "2026-12-19T15:29:40.117Z"
+  "checked": "2026-12-20T15:42:17.816Z"
  },
  "Ville de Sherbrooke": {
   "status": "found",
   "url": "https://www.linkedin.com/company/ville-de-sherbrooke",
   "via": "careers page found from the website",
   "site": "https://www.ville.sherbrooke.qc.ca/",
-  "checked": "2026-12-19T15:29:01.332Z"
+  "checked": "2026-12-20T15:42:53.843Z"
  },
  "Montfort Hospital": {
   "status": "not_found",
@@ -6190,7 +6186,7 @@
  "Mackenzie Health": {
   "status": "retry",
   "site": "https://www.mackenziehealth.ca/",
-  "checked": "2026-12-19T15:29:17.407Z"
+  "checked": "2026-12-20T15:42:40.029Z"
  },
  "RAMQ (Régie de l'assurance maladie du Québec)": {
   "status": "not_found",
@@ -6204,7 +6200,7 @@
   "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
   "via": "job board found from the website",
   "site": "https://www.ipsos.com/",
-  "checked": "2026-12-19T15:28:41.072Z"
+  "checked": "2026-12-20T15:41:58.072Z"
  },
  "City of Whitehorse": {
   "status": "not_found",
@@ -6218,7 +6214,7 @@
   "url": "https://jobs.ashbyhq.com/1password",
   "via": "job board found from the website",
   "site": "https://www.communitech.ca/",
-  "checked": "2026-12-19T15:28:43.542Z"
+  "checked": "2026-12-20T15:42:19.689Z"
  },
  "Kearney Canada": {
   "status": "check_page",
@@ -6239,21 +6235,19 @@
   "url": "https://www.roberthalf.com/ca/en/find-jobs",
   "via": "careers page found from the website",
   "site": "https://www.roberthalf.com/ca/en",
-  "checked": "2026-12-19T15:29:01.596Z"
+  "checked": "2026-12-20T15:41:56.036Z"
  },
  "Brookfield Residential": {
-  "status": "found",
-  "url": "https://brookfield.wd5.myworkdayjobs.com/brookfieldproperties",
-  "via": "job board found from the website",
+  "status": "retry",
   "site": "https://www.brookfieldresidential.com/",
-  "checked": "2026-12-19T15:29:35.511Z"
+  "checked": "2026-12-20T15:42:32.488Z"
  },
  "Dig Insights": {
   "status": "found",
   "url": "https://secure.collage.co/jobs/dig-insights",
   "via": "careers page found from the website",
   "site": "https://www.diginsights.com/",
-  "checked": "2026-12-19T15:28:46.301Z"
+  "checked": "2026-12-20T15:41:49.866Z"
  },
  "Alamos Gold": {
   "status": "check_page",
@@ -6274,7 +6268,7 @@
   "url": "https://www.energyfuels.com/careers/",
   "via": "careers page found from the website",
   "site": "https://www.energyfuels.com/",
-  "checked": "2026-12-19T15:28:48.932Z"
+  "checked": "2026-12-20T15:42:09.409Z"
  },
  "SSR Mining": {
   "status": "not_found",
@@ -6295,14 +6289,14 @@
   "url": "https://careers.colliers.com/jobs?options=802&page=1",
   "via": "careers page found from the website",
   "site": "http://www.colliers.com",
-  "checked": "2026-12-19T15:28:52.830Z"
+  "checked": "2026-12-20T15:42:10.641Z"
  },
  "WalletHub": {
   "status": "found",
   "url": "https://wallethub.com/jobs/",
   "via": "careers page found from the website",
   "site": "https://wallethub.com/",
-  "checked": "2026-12-19T15:29:08.977Z"
+  "checked": "2026-12-20T15:41:46.644Z"
  },
  "Mott MacDonald Canada": {
   "status": "not_found",
@@ -6323,7 +6317,7 @@
   "url": "https://jobs.siemens.com/en_US/externaljobs/SearchJobs/?42392=%5B67940248%5D&42392_format=17551&listFilterMode=1&folderRecordsPerPage=6&",
   "via": "careers page found from the website",
   "site": "https://www.siemens.com/en-us/",
-  "checked": "2026-12-19T15:29:10.931Z"
+  "checked": "2026-12-20T15:41:50.778Z"
  },
  "DNSimple": {
   "status": "check_page",
@@ -6358,26 +6352,26 @@
   "url": "https://jobs.dayforcehcm.com/fieldeffect/CANDIDATEPORTAL",
   "via": "careers page found from the website",
   "site": "https://fieldeffect.com/",
-  "checked": "2026-12-19T15:29:12.631Z"
+  "checked": "2026-12-20T15:42:39.096Z"
  },
  "STEMCELL Technologies": {
   "status": "found",
   "url": "https://jobs.stemcell.com/search-jobs",
   "via": "careers page found from the website",
   "site": "https://www.stemcell.com/",
-  "checked": "2026-12-19T15:28:20.097Z"
+  "checked": "2026-12-20T15:41:58.769Z"
  },
  "TC Energy": {
   "status": "retry",
   "site": "http://www.transcanada.com/",
-  "checked": "2026-12-19T15:29:38.218Z"
+  "checked": "2026-12-20T15:42:36.599Z"
  },
  "SGI (Saskatchewan Government Insurance)": {
   "status": "found",
   "url": "https://smokingguninc.com/careers/",
   "via": "careers page found from the website",
   "site": "http://www.smokingguninc.com",
-  "checked": "2026-12-19T15:28:20.616Z"
+  "checked": "2026-12-20T15:42:00.777Z"
  },
  "American Express Canada": {
   "status": "not_found",
@@ -6405,7 +6399,7 @@
   "url": "https://aldogroup.jobs.hr.cloud.sap/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.aldogroup.com/",
-  "checked": "2026-12-19T15:28:55.831Z"
+  "checked": "2026-12-20T15:41:48.454Z"
  },
  "Government of New Brunswick": {
   "status": "check_page",
@@ -6466,7 +6460,7 @@
  "Home Trust (Home Bank)": {
   "status": "retry",
   "site": "https://www.hometrust.ca/",
-  "checked": "2026-12-19T15:29:42.586Z"
+  "checked": "2026-12-20T15:46:46.392Z"
  },
  "Nesto": {
   "status": "not_found",
@@ -6494,14 +6488,14 @@
   "url": "https://job-boards.greenhouse.io/siei",
   "via": "job board found from the website",
   "site": "https://www.sie.com",
-  "checked": "2026-12-19T15:28:33.848Z"
+  "checked": "2026-12-20T15:41:47.179Z"
  },
  "Gallagher Canada": {
   "status": "found",
   "url": "https://careers.gallagher.com/",
   "via": "careers page found from the website",
   "site": "https://am.gallagher.com/en-CA",
-  "checked": "2026-12-19T15:28:27.073Z"
+  "checked": "2026-12-20T15:41:42.248Z"
  },
  "DUCA Credit Union": {
   "status": "not_found",
@@ -6522,7 +6516,7 @@
   "url": "https://jobs.takeda.com/search-jobs",
   "via": "careers page found from the website",
   "site": "https://www.takeda.com/en-ca/",
-  "checked": "2026-12-19T15:28:33.658Z"
+  "checked": "2026-12-20T15:41:31.947Z"
  },
  "Airbus Canada": {
   "status": "not_found",
@@ -6571,7 +6565,7 @@
   "url": "https://join.cnh.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.cnh.com",
-  "checked": "2026-12-19T15:28:43.601Z"
+  "checked": "2026-12-20T15:41:55.734Z"
  },
  "Associated Engineering": {
   "status": "not_found",
@@ -6634,7 +6628,7 @@
   "url": "https://amii.bamboohr.com/careers",
   "via": "job board found from the website",
   "site": "https://www.amii.ca/",
-  "checked": "2026-12-19T15:28:45.724Z"
+  "checked": "2026-12-20T15:41:43.802Z"
  },
  "Joseph Brant Hospital": {
   "status": "not_found",
@@ -6669,7 +6663,7 @@
   "url": "https://conference-board.acquiretm.com/home.aspx",
   "via": "careers page found from the website",
   "site": "https://www.conference-board.org/north-america/canada/",
-  "checked": "2026-12-19T15:28:41.902Z"
+  "checked": "2026-12-20T15:42:06.314Z"
  },
  "City of Yellowknife": {
   "status": "not_found",
@@ -6688,28 +6682,28 @@
  "Avison Young": {
   "status": "retry",
   "site": "https://www.avisonyoung.ca/",
-  "checked": "2026-12-19T15:29:03.511Z"
+  "checked": "2026-12-20T15:42:57.837Z"
  },
  "Equifax Canada": {
   "status": "found",
   "url": "https://careers.equifax.com/en/",
   "via": "careers page found from the website",
   "site": "https://www.equifax.ca/personal/",
-  "checked": "2026-12-19T15:28:37.898Z"
+  "checked": "2026-12-20T15:41:53.450Z"
  },
  "Hays Canada": {
   "status": "found",
   "url": "https://www.haysusa.com/Jobs.aspx",
   "via": "careers page found from the website",
   "site": "http://www.haysusa.com",
-  "checked": "2026-12-19T15:28:36.682Z"
+  "checked": "2026-12-20T15:41:53.041Z"
  },
  "GFL Environmental": {
   "status": "found",
   "url": "https://careers.gflenv.com/jobs",
   "via": "careers page found from the website",
   "site": "https://gflenv.com/",
-  "checked": "2026-12-19T15:28:47.575Z"
+  "checked": "2026-12-20T15:41:47.705Z"
  },
  "Tecsys": {
   "status": "not_found",
@@ -6723,7 +6717,7 @@
   "url": "https://jobs.libertyenergyandwater.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.algonquinpower.com",
-  "checked": "2026-12-19T15:28:52.447Z"
+  "checked": "2026-12-20T15:41:49.034Z"
  },
  "Russel Metals": {
   "status": "not_found",
@@ -6740,25 +6734,23 @@
   "checked": "2026-12-15T08:05:27.283Z"
  },
  "RebelMouse": {
-  "status": "found",
-  "url": "https://rebelmouse.recruitee.com",
-  "via": "job board found from the website",
+  "status": "retry",
   "site": "https://www.rebelmouse.com/",
-  "checked": "2026-12-19T15:29:07.424Z"
+  "checked": "2026-12-20T15:42:17.700Z"
  },
  "Confederation College": {
   "status": "found",
   "url": "https://beendigen.bamboohr.com/jobs",
   "via": "job board found from the website",
   "site": "https://www.confederationcollege.ca/",
-  "checked": "2026-12-19T15:28:42.267Z"
+  "checked": "2026-12-20T15:42:13.285Z"
  },
  "Sheridan College": {
   "status": "found",
   "url": "https://sheridan.njoyn.com/CL3/xweb/xweb.asp?page=joblisting&CLID=55117",
   "via": "careers page found from the website",
   "site": "https://www.sheridancollege.ca/",
-  "checked": "2026-12-19T15:29:11.926Z"
+  "checked": "2026-12-20T15:41:51.272Z"
  },
  "Eidos-Montréal": {
   "status": "not_found",
@@ -6807,7 +6799,7 @@
   "url": "https://www.vendasta.com/company/careers/",
   "via": "careers page found from the website",
   "site": "https://www.vendasta.com/",
-  "checked": "2026-12-19T15:28:28.898Z"
+  "checked": "2026-12-20T15:41:35.875Z"
  },
  "HomeEquity Bank": {
   "status": "not_found",
@@ -6821,7 +6813,7 @@
   "url": "https://careers.albertahealthservices.ca/hot-jobs",
   "via": "careers page found from the website",
   "site": "https://www.albertahealthservices.ca/",
-  "checked": "2026-12-19T15:28:56.158Z"
+  "checked": "2026-12-20T15:41:46.762Z"
  },
  "Synergy Credit Union": {
   "status": "not_found",
@@ -6842,7 +6834,7 @@
   "url": "https://jobs.apple.com/de-at/search?location=austria-AUT",
   "via": "careers page found from the website",
   "site": "https://apple.com/at/",
-  "checked": "2026-12-19T15:30:32.159Z"
+  "checked": "2026-12-20T15:43:05.735Z"
  },
  "La Capitale / Beneva General Insurance": {
   "status": "not_found",
@@ -6856,7 +6848,7 @@
   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One",
   "via": "job board found from the website",
   "site": "https://www.capitalone.ca/",
-  "checked": "2026-12-19T15:28:49.489Z"
+  "checked": "2026-12-20T15:42:26.919Z"
  },
  "Mawer Investment Management": {
   "status": "not_found",
@@ -6870,12 +6862,14 @@
   "url": "https://jobs.dayforcehcm.com/en-CA/richardsonwealth/CANDIDATEPORTAL",
   "via": "careers page found from the website",
   "site": "https://richardsonwealth.com/",
-  "checked": "2026-12-19T15:29:49.526Z"
+  "checked": "2026-12-20T15:43:57.643Z"
  },
  "HUB International Canada": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://hubinternational.wd1.myworkdayjobs.com/HUBInternational",
+  "via": "job board found from the website",
   "site": "http://www.hubinternational.com",
-  "checked": "2026-12-19T15:30:08.456Z"
+  "checked": "2026-12-20T15:46:36.060Z"
  },
  "Cardinal Health Canada": {
   "status": "not_found",
@@ -6903,7 +6897,7 @@
   "url": "https://toyotamotorjobs.tmmc.ca/x/openings",
   "via": "careers page found from the website",
   "site": "https://tmmc.ca/",
-  "checked": "2026-12-19T15:28:54.841Z"
+  "checked": "2026-12-20T15:41:35.921Z"
  },
  "ABC Technologies": {
   "status": "not_found",
@@ -6917,7 +6911,7 @@
   "url": "https://jobs.ashbyhq.com/Float",
   "via": "job board found from the website",
   "site": "https://floatfinancial.com/",
-  "checked": "2026-12-19T15:28:24.762Z"
+  "checked": "2026-12-20T15:41:36.582Z"
  },
  "Kellanova Canada": {
   "status": "not_found",
@@ -6931,7 +6925,7 @@
   "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=38&org=BCSC",
   "via": "job board found from the website",
   "site": "https://www.bcsc.bc.ca/",
-  "checked": "2026-12-19T15:28:40.672Z"
+  "checked": "2026-12-20T15:41:45.536Z"
  },
  "SIR Corp": {
   "status": "not_found",
@@ -6959,7 +6953,7 @@
   "url": "https://eklv.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
   "via": "job board found from the website",
   "site": "https://en.sleepcountry.ca/",
-  "checked": "2026-12-19T15:28:34.979Z"
+  "checked": "2026-12-20T15:41:46.330Z"
  },
  "Orillia Soldiers' Memorial Hospital": {
   "status": "check_page",
@@ -7001,7 +6995,7 @@
   "url": "https://www.epsb.ca/ourdistrict/careers/exempt/",
   "via": "careers page found from the website",
   "site": "https://www.epsb.ca/",
-  "checked": "2026-12-19T15:29:02.911Z"
+  "checked": "2026-12-20T15:41:40.243Z"
  },
  "City of Sarnia": {
   "status": "not_found",
@@ -7015,28 +7009,28 @@
   "url": "https://akisqnuk.bamboohr.com/careers",
   "via": "job board found from the website",
   "site": "https://fnha.ca/",
-  "checked": "2026-12-19T15:28:40.632Z"
+  "checked": "2026-12-20T15:42:04.170Z"
  },
  "Cape Breton Regional Municipality": {
   "status": "found",
   "url": "https://cbrm.ns.ca/about-cbrm/employment/current-opportunities/",
   "via": "careers page found from the website",
   "site": "http://www.cbrm.ns.ca/",
-  "checked": "2026-12-19T15:28:41.738Z"
+  "checked": "2026-12-20T15:41:50.593Z"
  },
  "City of Mississauga": {
   "status": "found",
   "url": "https://jobs.mississauga.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.mississauga.ca/",
-  "checked": "2026-12-19T15:28:36.782Z"
+  "checked": "2026-12-20T15:42:25.281Z"
  },
  "City of Burnaby": {
   "status": "found",
   "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/jobSearch?org=CITYBURNABY&cws=37",
   "via": "job board found from the website",
   "site": "https://shadboltcentre.com",
-  "checked": "2026-12-19T15:28:43.224Z"
+  "checked": "2026-12-20T15:41:41.975Z"
  },
  "CIFAR": {
   "status": "not_found",
@@ -7055,7 +7049,7 @@
  "Insight Global Canada": {
   "status": "retry",
   "site": "https://insightglobal.com/",
-  "checked": "2026-12-19T15:28:58.805Z"
+  "checked": "2026-12-20T15:45:59.714Z"
  },
  "Northwest Territories Housing Corporation (Housing NWT)": {
   "status": "not_found",
@@ -7083,21 +7077,21 @@
   "url": "https://jobs.smartrecruiters.com/RolandBerger",
   "via": "job board found from the website",
   "site": "https://www.rolandberger.com/en/?country=CA",
-  "checked": "2026-12-19T15:28:44.491Z"
+  "checked": "2026-12-20T15:41:45.347Z"
  },
  "Marvell Canada": {
-  "status": "not_found",
-  "url": "",
+  "status": "found",
+  "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+  "via": "job board found from the website",
   "site": "https://www.marvell.com/",
-  "note": "Careers page not found on the website - add a careers link",
-  "checked": "2026-12-13T02:02:29.701Z"
+  "checked": "2026-12-20T15:42:09.733Z"
  },
  "Worley Canada": {
   "status": "found",
   "url": "https://jobs.worley.com/careers?start=0&pid=1133916568826&sort_by=hot",
   "via": "careers page found from the website",
   "site": "https://www.worley.com/",
-  "checked": "2026-12-19T15:28:42.121Z"
+  "checked": "2026-12-20T15:41:58.133Z"
  },
  "Unity Technologies Canada": {
   "status": "not_found",
@@ -7111,7 +7105,7 @@
   "url": "https://employmenthero.com/jobs/",
   "via": "careers page found from the website",
   "site": "https://employmenthero.com/",
-  "checked": "2026-12-19T15:29:06.006Z"
+  "checked": "2026-12-20T15:42:15.413Z"
  },
  "Strathcona Resources": {
   "status": "not_found",
@@ -7139,7 +7133,7 @@
   "url": "https://www.linkedin.com/company/jamieson-wellness/jobs/?viewAsMember=true",
   "via": "careers page found from the website",
   "site": "https://jamiesonwellness.com/",
-  "checked": "2026-12-19T15:29:26.611Z"
+  "checked": "2026-12-20T15:43:06.385Z"
  },
  "Nestlé Canada": {
   "status": "not_found",
@@ -7167,14 +7161,14 @@
   "url": "https://article.pinpointhq.com/",
   "via": "careers page found from the website",
   "site": "https://www.article.com/",
-  "checked": "2026-12-19T15:28:26.361Z"
+  "checked": "2026-12-20T15:41:37.519Z"
  },
  "VIA Rail Canada": {
   "status": "found",
   "url": "https://careers.viarail.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.viarail.ca/en",
-  "checked": "2026-12-19T15:28:27.856Z"
+  "checked": "2026-12-20T15:41:37.323Z"
  },
  "George Weston": {
   "status": "not_found",
@@ -7195,7 +7189,7 @@
   "url": "https://www.cgi.com/en/careers",
   "via": "careers page found from the website",
   "site": "https://www.cgi.com/",
-  "checked": "2026-12-19T15:28:25.925Z"
+  "checked": "2026-12-20T15:41:55.876Z"
  },
  "Motus Bank": {
   "status": "not_found",
@@ -7216,7 +7210,7 @@
   "url": "https://medaviehs.wd10.myworkdayjobs.com/en-US/Medavie_External",
   "via": "job board found from the website",
   "site": "https://www.medaviebluecross.ca/",
-  "checked": "2026-12-19T15:29:01.168Z"
+  "checked": "2026-12-20T15:41:52.411Z"
  },
  "Alterna Savings / Alterna Bank": {
   "status": "not_found",
@@ -7230,28 +7224,28 @@
   "url": "https://wbgamesmontreal.com/careers/",
   "via": "careers page found from the website",
   "site": "http://wbgamesmontreal.com/",
-  "checked": "2026-12-19T15:28:57.329Z"
+  "checked": "2026-12-20T15:41:29.487Z"
  },
  "Saskatchewan Health Authority": {
   "status": "found",
   "url": "https://emqk.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
   "via": "job board found from the website",
   "site": "https://www.saskhealthauthority.ca/",
-  "checked": "2026-12-19T15:29:06.437Z"
+  "checked": "2026-12-20T15:42:33.689Z"
  },
  "J.P. Morgan Canada": {
   "status": "found",
   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
   "via": "job board found from the website",
   "site": "http://www.jpmorgan.com/pages/jpmorgan",
-  "checked": "2026-12-19T15:30:19.871Z"
+  "checked": "2026-12-20T15:43:12.801Z"
  },
  "Paystone": {
   "status": "found",
   "url": "https://paystone.applytojob.com/apply",
   "via": "careers page found from the website",
   "site": "https://www.paystone.com/",
-  "checked": "2026-12-19T15:28:31.235Z"
+  "checked": "2026-12-20T15:41:50.007Z"
  },
  "Assiniboine Credit Union": {
   "status": "not_found",
@@ -7265,14 +7259,14 @@
   "url": "https://www.linkedin.com/company/goldman-sachs",
   "via": "careers page found from the website",
   "site": "https://www.goldmansachs.com/",
-  "checked": "2026-12-19T15:29:12.685Z"
+  "checked": "2026-12-20T15:43:20.570Z"
  },
  "Munich Re Canada": {
   "status": "found",
   "url": "https://careers.munichre.com/en/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B%22key%22:%22custom_fields.Brands%22,%22value%22:%22Munich+Re+all+companies%22%7D]",
   "via": "careers page found from the website",
   "site": "https://www.munichre.com/ca-non-life/en.html",
-  "checked": "2026-12-19T15:28:32.409Z"
+  "checked": "2026-12-20T15:41:52.264Z"
  },
  "Maple Lodge Farms": {
   "status": "not_found",
@@ -7286,7 +7280,7 @@
   "url": "https://jobs.rogers.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.rogerssportsandmedia.com/",
-  "checked": "2026-12-19T15:29:04.966Z"
+  "checked": "2026-12-20T15:42:06.455Z"
  },
  "Elexicon Energy": {
   "status": "not_found",
@@ -7335,7 +7329,7 @@
   "url": "https://careers.magellan.aero/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.magellan.aero/",
-  "checked": "2026-12-19T15:28:31.435Z"
+  "checked": "2026-12-20T15:41:56.177Z"
  },
  "Legislative Assembly of Ontario": {
   "status": "not_found",
@@ -7356,14 +7350,14 @@
   "url": "https://jobs-emplois.ottawa.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.ottawapolice.ca/",
-  "checked": "2026-12-19T15:28:36.105Z"
+  "checked": "2026-12-20T15:41:40.598Z"
  },
  "Covenant Health": {
   "status": "found",
   "url": "https://careers.covenanthealth.ca/",
   "via": "careers page found from the website",
   "site": "https://covenanthealth.ca/",
-  "checked": "2026-12-19T15:28:35.611Z"
+  "checked": "2026-12-20T15:42:23.428Z"
  },
  "Town of Fort Erie": {
   "status": "not_found",
@@ -7405,7 +7399,7 @@
   "url": "https://careers.hsnsudbury.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.hsnsudbury.ca/portalen/",
-  "checked": "2026-12-19T15:28:48.551Z"
+  "checked": "2026-12-20T15:41:46.432Z"
  },
  "Protiviti Canada": {
   "status": "not_found",
@@ -7419,7 +7413,7 @@
   "url": "https://careers.smartrecruiters.com/TheNielsenCompany",
   "via": "job board found from the website",
   "site": "https://www.nielsen.com",
-  "checked": "2026-12-19T15:28:44.198Z"
+  "checked": "2026-12-20T15:41:45.788Z"
  },
  "Canadian Red Cross": {
   "status": "not_found",
@@ -7433,14 +7427,14 @@
   "url": "https://jobs.ashbyhq.com/Rose%20Rocket",
   "via": "job board found from the website",
   "site": "https://www.roserocket.com/",
-  "checked": "2026-12-19T15:29:01.665Z"
+  "checked": "2026-12-20T15:41:59.626Z"
  },
  "Optiver Canada": {
   "status": "found",
   "url": "https://www.optiver.com/join-us/jobs/",
   "via": "careers page found from the website",
   "site": "http://www.optiver.com/",
-  "checked": "2026-12-19T15:29:08.350Z"
+  "checked": "2026-12-20T15:42:16.033Z"
  },
  "Denison Mines": {
   "status": "not_found",
@@ -7459,7 +7453,7 @@
  "Secure Energy Services": {
   "status": "retry",
   "site": "http://secure-energy.com/",
-  "checked": "2026-12-19T15:29:29.374Z"
+  "checked": "2026-12-20T15:42:36.367Z"
  },
  "Department of Finance Canada": {
   "status": "not_found",
@@ -7480,14 +7474,14 @@
   "url": "https://www.carnegiehighered.com/about/careers/",
   "via": "careers page found from the website",
   "site": "https://www.carnegiehighered.com/fire-engine-red-student-search/",
-  "checked": "2026-12-19T15:28:41.203Z"
+  "checked": "2026-12-20T15:42:11.817Z"
  },
  "Alto (VIA HFR)": {
   "status": "found",
   "url": "https://carrieres-careers.altotrain.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://hfr-tgf.ca/",
-  "checked": "2026-12-19T15:28:56.005Z"
+  "checked": "2026-12-20T15:42:28.453Z"
  },
  "Lifetime Value Company": {
   "status": "not_found",
@@ -7529,7 +7523,7 @@
   "url": "https://efjm.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/TFI",
   "via": "job board found from the website",
   "site": "https://tfiintl.com",
-  "checked": "2026-12-19T15:29:00.719Z"
+  "checked": "2026-12-20T15:41:35.655Z"
  },
  "Assumption Life": {
   "status": "not_found",
@@ -7550,7 +7544,7 @@
   "url": "https://urcareers.uregina.ca/postings/search",
   "via": "careers page found from the website",
   "site": "https://www.uregina.ca/",
-  "checked": "2026-12-19T15:28:29.352Z"
+  "checked": "2026-12-20T15:41:40.461Z"
  },
  "Verafin": {
   "status": "not_found",
@@ -7571,14 +7565,14 @@
   "url": "https://automattic.com/work-with-us/jobs/",
   "via": "careers page found from the website",
   "site": "https://automattic.com/",
-  "checked": "2026-12-19T15:28:28.203Z"
+  "checked": "2026-12-20T15:41:49.925Z"
  },
  "Absolute Software": {
   "status": "found",
   "url": "https://jobs.jobvite.com/absolute/",
   "via": "careers page found from the website",
   "site": "http://www.absolute.com/",
-  "checked": "2026-12-19T15:28:56.560Z"
+  "checked": "2026-12-20T15:41:31.665Z"
  },
  "Canadian North": {
   "status": "not_found",
@@ -7602,16 +7596,18 @@
   "checked": "2026-12-15T07:47:17.353Z"
  },
  "RGA Canada": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://rgare.wd1.myworkdayjobs.com/en-US/Careers",
+  "via": "job board found from the website",
   "site": "http://www.rgare.com",
-  "checked": "2026-12-19T15:29:30.397Z"
+  "checked": "2026-12-20T15:42:08.747Z"
  },
  "Zurich Canada": {
   "status": "found",
   "url": "https://jobs.stadt-zuerich.ch/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.stadt-zuerich.ch/",
-  "checked": "2026-12-19T15:28:36.909Z"
+  "checked": "2026-12-20T15:41:41.691Z"
  },
  "Frank And Oak": {
   "status": "not_found",
@@ -7625,26 +7621,26 @@
   "url": "https://jobs.lactalisexperience.fr/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.lactalis.ca/",
-  "checked": "2026-12-19T15:29:05.803Z"
+  "checked": "2026-12-20T15:42:14.700Z"
  },
  "Bell Media": {
   "status": "found",
   "url": "https://jobs.bce.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.bellmedia.ca/",
-  "checked": "2026-12-19T15:28:38.413Z"
+  "checked": "2026-12-20T15:42:15.259Z"
  },
  "iA Private Wealth": {
   "status": "retry",
   "site": "https://iaprivatewealth.ca/",
-  "checked": "2026-12-19T15:29:24.536Z"
+  "checked": "2026-12-20T15:42:32.548Z"
  },
  "NOVA Chemicals": {
   "status": "found",
   "url": "https://jobs.novachem.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.novachemicals.com",
-  "checked": "2026-12-19T15:28:26.034Z"
+  "checked": "2026-12-20T15:41:52.453Z"
  },
  "Equinor Canada": {
   "status": "not_found",
@@ -7665,7 +7661,7 @@
   "url": "https://careers.dhl.com/amer/en",
   "via": "careers page found from the website",
   "site": "https://www.dhl.com",
-  "checked": "2026-12-19T15:28:38.018Z"
+  "checked": "2026-12-20T15:42:18.909Z"
  },
  "Greater Toronto Airports Authority": {
   "status": "not_found",
@@ -7679,14 +7675,14 @@
   "url": "https://careers.l3harris.com/en/search-jobs",
   "via": "careers page found from the website",
   "site": "https://www.l3harris.com",
-  "checked": "2026-12-19T15:28:34.322Z"
+  "checked": "2026-12-20T15:41:47.869Z"
  },
  "Brant Community Healthcare System": {
   "status": "found",
   "url": "https://www.bchsys.org/careers-and-volunteering/",
   "via": "careers page found from the website",
   "site": "https://www.bchsys.org",
-  "checked": "2026-12-19T15:28:38.668Z"
+  "checked": "2026-12-20T15:42:11.199Z"
  },
  "Netflix Canada": {
   "status": "not_found",
@@ -7700,7 +7696,7 @@
   "url": "https://metrovancouver.org/about-us/careers",
   "via": "careers page found from the website",
   "site": "https://metrovancouver.org/",
-  "checked": "2026-12-19T15:28:41.237Z"
+  "checked": "2026-12-20T15:42:16.490Z"
  },
  "Providence Care": {
   "status": "not_found",
@@ -7721,7 +7717,7 @@
   "url": "https://www.edmonton.ca/city_government/jobs?utm_source=top&utm_campaign=jobs",
   "via": "careers page found from the website",
   "site": "https://www.edmonton.ca/edmonton-transit-system-ets",
-  "checked": "2026-12-19T15:28:38.392Z"
+  "checked": "2026-12-20T15:41:39.888Z"
  },
  "Centre de services scolaire de Montréal": {
   "status": "not_found",
@@ -7749,14 +7745,14 @@
   "url": "https://careers.brampton.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.brampton.ca/",
-  "checked": "2026-12-19T15:28:42.629Z"
+  "checked": "2026-12-20T15:42:05.697Z"
  },
  "CancerCare Manitoba": {
   "status": "found",
   "url": "https://careers.wrha.mb.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.cancercare.mb.ca/",
-  "checked": "2026-12-19T15:28:46.356Z"
+  "checked": "2026-12-20T15:41:42.980Z"
  },
  "TRCA (Toronto and Region Conservation Authority)": {
   "status": "check_page",
@@ -7777,12 +7773,12 @@
   "url": "https://jobs.circana.com/careers?start=0&pid=1133916283526&sort_by=hot&filter_department=-Scanscape+Field",
   "via": "careers page found from the website",
   "site": "https://www.circana.com/",
-  "checked": "2026-12-19T15:28:40.880Z"
+  "checked": "2026-12-20T15:42:31.906Z"
  },
  "EllisDon": {
   "status": "retry",
   "site": "https://www.ellisdon.com/",
-  "checked": "2026-12-19T15:29:07.740Z"
+  "checked": "2026-12-20T15:44:40.263Z"
  },
  "RTX Canada (Collins Aerospace)": {
   "status": "not_found",
@@ -7852,7 +7848,7 @@
   "url": "https://careers.wasteconnections.com/canada/us/en",
   "via": "careers page found from the website",
   "site": "https://www.wasteconnectionscanada.com/",
-  "checked": "2026-12-19T15:29:06.084Z"
+  "checked": "2026-12-20T15:41:45.569Z"
  },
  "UFA Co-operative": {
   "status": "not_found",
@@ -7880,7 +7876,7 @@
   "url": "https://careers.ausenco.com/jobs/search",
   "via": "careers page found from the website",
   "site": "https://www.ausenco.com/",
-  "checked": "2026-12-19T15:28:50.449Z"
+  "checked": "2026-12-20T15:42:11.719Z"
  },
  "Vancouver Island University": {
   "status": "check_page",
@@ -7894,14 +7890,14 @@
   "url": "https://www.cbu.ca/apply-now/",
   "via": "careers page found from the website",
   "site": "https://www.cbu.ca/",
-  "checked": "2026-12-19T15:29:05.780Z"
+  "checked": "2026-12-20T15:42:01.494Z"
  },
  "Vancouver Community College": {
   "status": "found",
   "url": "https://gjobs.neogov.ca/careers/vcc",
   "via": "careers page found from the website",
   "site": "https://www.vcc.ca/",
-  "checked": "2026-12-19T15:28:48.628Z"
+  "checked": "2026-12-20T15:42:37.442Z"
  },
  "Université de Sherbrooke": {
   "status": "not_found",
@@ -7915,26 +7911,26 @@
   "url": "https://www.gov.nt.ca/careers/en/search/job",
   "via": "careers page found from the website",
   "site": "http://www.auroracollege.nt.ca",
-  "checked": "2026-12-19T15:28:55.980Z"
+  "checked": "2026-12-20T15:42:04.148Z"
  },
  "University of Waterloo": {
   "status": "retry",
   "site": "https://uwaterloo.ca",
-  "checked": "2026-12-19T15:29:02.642Z"
+  "checked": "2026-12-20T15:42:23.150Z"
  },
  "Nova Scotia Health": {
   "status": "found",
   "url": "https://jobs.nshealth.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.nshealth.ca/",
-  "checked": "2026-12-19T15:29:01.826Z"
+  "checked": "2026-12-20T15:41:35.238Z"
  },
  "BC Hydro": {
   "status": "found",
   "url": "https://www.bchydro.com/toolbar/careers.html",
   "via": "careers page found from the website",
   "site": "https://www.bchydro.com/index.html",
-  "checked": "2026-12-19T15:28:25.883Z"
+  "checked": "2026-12-20T15:41:34.652Z"
  },
  "Canada Life": {
   "status": "check_page",
@@ -7946,7 +7942,7 @@
  "Northwest Territories Power Corporation": {
   "status": "retry",
   "site": "http://www.ntpc.com",
-  "checked": "2026-12-19T15:29:29.288Z"
+  "checked": "2026-12-20T15:42:00.106Z"
  },
  "AMD": {
   "status": "check_page",
@@ -7960,7 +7956,7 @@
   "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/jobSearch?org=SIMOFRAS&cws=37",
   "via": "job board found from the website",
   "site": "https://www.sfu.ca/",
-  "checked": "2026-12-19T15:28:24.200Z"
+  "checked": "2026-12-20T15:42:25.143Z"
  },
  "Santander Consumer Bank Canada": {
   "status": "not_found",
@@ -7974,7 +7970,7 @@
   "url": "https://nlhealthservices.ca/careers/why-nl-health-services/",
   "via": "careers page found from the website",
   "site": "https://nlhealthservices.ca/",
-  "checked": "2026-12-19T15:28:58.718Z"
+  "checked": "2026-12-20T15:41:33.846Z"
  },
  "WestJet": {
   "status": "check_page",
@@ -8002,12 +7998,12 @@
   "url": "https://careers.atkinsrealis.com/en/jobs?location=united-states-of-america",
   "via": "careers page found from the website",
   "site": "http://www.snclavalin.com",
-  "checked": "2026-12-19T15:28:31.231Z"
+  "checked": "2026-12-20T15:41:57.231Z"
  },
  "The Home Depot Canada": {
   "status": "retry",
   "site": "https://www.homedepot.ca/foundation",
-  "checked": "2026-12-19T15:30:44.009Z"
+  "checked": "2026-12-20T15:44:27.784Z"
  },
  "Lendesk (Finastra)": {
   "status": "not_found",
@@ -8026,7 +8022,7 @@
  "Accenture Canada": {
   "status": "retry",
   "site": "https://www.accenture.com/en?country=US",
-  "checked": "2026-12-19T15:29:28.680Z"
+  "checked": "2026-12-20T15:42:27.392Z"
  },
  "Green Shield Canada": {
   "status": "not_found",
@@ -8047,7 +8043,7 @@
   "url": "https://jobs.jobvite.com/dynacare",
   "via": "careers page found from the website",
   "site": "https://www.dynacare.ca/",
-  "checked": "2026-12-19T15:28:35.329Z"
+  "checked": "2026-12-20T15:42:10.338Z"
  },
  "OMERS Ventures": {
   "status": "not_found",
@@ -8103,21 +8099,21 @@
   "url": "https://careers.yvr.ca/search-jobs",
   "via": "careers page found from the website",
   "site": "https://www.yvr.ca/",
-  "checked": "2026-12-19T15:28:27.912Z"
+  "checked": "2026-12-20T15:41:45.811Z"
  },
  "Rockwell Automation Canada": {
   "status": "found",
   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation",
   "via": "job board found from the website",
   "site": "http://www.rockwellautomation.com/en_NA/overview.page",
-  "checked": "2026-12-19T15:29:03.308Z"
+  "checked": "2026-12-20T15:42:18.936Z"
  },
  "Altitude Sports": {
   "status": "found",
   "url": "https://altitude-sports.zohorecruit.com/jobs/Careers",
   "via": "careers page found from the website",
   "site": "https://www.altitude-sports.com/",
-  "checked": "2026-12-19T15:28:54.588Z"
+  "checked": "2026-12-20T15:42:28.079Z"
  },
  "Huron Perth Healthcare Alliance": {
   "status": "not_found",
@@ -8180,7 +8176,7 @@
   "url": "https://www.winnipeg.ca/careers/transit-jobs",
   "via": "careers page found from the website",
   "site": "https://winnipegtransit.com",
-  "checked": "2026-12-19T15:29:04.937Z"
+  "checked": "2026-12-20T15:42:01.867Z"
  },
  "Alcool NB Liquor": {
   "status": "not_found",
@@ -8194,7 +8190,7 @@
   "url": "https://careers.wrha.mb.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.wrha.mb.ca/",
-  "checked": "2026-12-19T15:29:08.894Z"
+  "checked": "2026-12-20T15:42:11.783Z"
  },
  "Infrastructure Ontario": {
   "status": "not_found",
@@ -8229,14 +8225,14 @@
   "url": "https://cityofhamilton.bamboohr.com/careers",
   "via": "job board found from the website",
   "site": "https://www.hamilton.ca/",
-  "checked": "2026-12-19T15:29:06.309Z"
+  "checked": "2026-12-20T15:42:14.004Z"
  },
  "Canadian Institute for Health Information (CIHI)": {
   "status": "found",
   "url": "https://clients.njoyn.com/cl3/xweb/xweb.asp?CLID=53103&page=joblisting&lang=1&_gl=1*p79ihj*_gcl_au*MTk5OTk3MDM4MC4xNzM2Nzk4OTcx*_ga*MTY2MjQyMTY4MS4xNzI5Nzg2NzIy*_ga_44X3CK377B*MTc0MzE3NDI0Mi4zMDkuMS4xNzQzMTc1MDQ1LjAuMC4w",
   "via": "careers page found from the website",
   "site": "https://www.cihi.ca/en",
-  "checked": "2026-12-19T15:29:53.482Z"
+  "checked": "2026-12-20T15:42:57.534Z"
  },
  "Harris Computer": {
   "status": "not_found",
@@ -8262,7 +8258,7 @@
  "Atlassian Canada": {
   "status": "retry",
   "site": "https://www.atlassian.com/",
-  "checked": "2026-12-19T15:29:35.307Z"
+  "checked": "2026-12-20T15:42:23.969Z"
  },
  "YMCA Canada": {
   "status": "not_found",
@@ -8297,7 +8293,7 @@
   "url": "https://ca.linkedin.com/company/silvercorp-metals-inc",
   "via": "careers page found from the website",
   "site": "https://silvercorpmetals.com/",
-  "checked": "2026-12-19T15:29:45.500Z"
+  "checked": "2026-12-20T15:42:40.988Z"
  },
  "NGEx Minerals": {
   "status": "not_found",
@@ -8346,7 +8342,7 @@
   "url": "https://www.symbotic.com/careers/jobs/",
   "via": "careers page found from the website",
   "site": "https://www.symbotic.com/",
-  "checked": "2026-12-19T15:28:42.385Z"
+  "checked": "2026-12-20T15:41:51.465Z"
  },
  "Discourse": {
   "status": "check_page",
@@ -8367,14 +8363,14 @@
   "url": "https://www.georgiancollege.ca/about-georgian/career-opportunities/",
   "via": "careers page found from the website",
   "site": "https://www.georgiancollege.ca/",
-  "checked": "2026-12-19T15:28:47.505Z"
+  "checked": "2026-12-20T15:41:50.343Z"
  },
  "FortisBC": {
   "status": "found",
   "url": "https://careers.fortisbc.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.fortisbc.com",
-  "checked": "2026-12-19T15:28:21.343Z"
+  "checked": "2026-12-20T15:41:39.154Z"
  },
  "Servus Credit Union": {
   "status": "check_page",
@@ -8402,7 +8398,7 @@
   "url": "https://jobs.nutrien.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.nutrien.com/",
-  "checked": "2026-12-19T15:29:02.242Z"
+  "checked": "2026-12-20T15:41:35.231Z"
  },
  "Crédit Agricole CIB Canada": {
   "status": "not_found",
@@ -8430,7 +8426,7 @@
   "url": "https://jobs.wawanesa.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.wawanesa.com/canada/",
-  "checked": "2026-12-19T15:28:22.238Z"
+  "checked": "2026-12-20T15:42:05.854Z"
  },
  "Sonnet Insurance": {
   "status": "not_found",
@@ -8451,12 +8447,14 @@
   "url": "https://fa-eomj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
   "via": "job board found from the website",
   "site": "https://www.trucooperativebank.ca/island-savings/personal",
-  "checked": "2026-12-19T15:28:24.686Z"
+  "checked": "2026-12-20T15:41:38.197Z"
  },
  "Lloyd's Canada": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://lloyds.wd3.myworkdayjobs.com/Lloyds-of-London",
+  "via": "job board found from the website",
   "site": "https://www.lloyds.com/",
-  "checked": "2026-12-19T15:29:11.498Z"
+  "checked": "2026-12-20T15:42:44.638Z"
  },
  "Mackenzie Investments": {
   "status": "not_found",
@@ -8559,14 +8557,14 @@
  "Lindt & Sprüngli Canada": {
   "status": "retry",
   "site": "https://www.lindt-spruengli.com/",
-  "checked": "2026-12-19T15:29:38.648Z"
+  "checked": "2026-12-20T15:42:46.288Z"
  },
  "Bosch Canada": {
   "status": "found",
   "url": "https://careers.smartrecruiters.com/BoschGroup",
   "via": "job board found from the website",
   "site": "https://www.bosch.com/",
-  "checked": "2026-12-19T15:28:52.202Z"
+  "checked": "2026-12-20T15:42:07.649Z"
  },
  "Nike Canada": {
   "status": "not_found",
@@ -8615,14 +8613,14 @@
   "url": "https://bwcterminals.wd12.myworkdayjobs.com/BWC",
   "via": "job board found from the website",
   "site": "https://www.hopaports.ca/",
-  "checked": "2026-12-19T15:28:40.126Z"
+  "checked": "2026-12-20T15:42:03.537Z"
  },
  "College of Nurses of Ontario": {
   "status": "found",
   "url": "https://cno.wd10.myworkdayjobs.com/Careers",
   "via": "job board found from the website",
   "site": "https://www.cno.org",
-  "checked": "2026-12-19T15:28:39.971Z"
+  "checked": "2026-12-20T15:42:11.885Z"
  },
  "Canadian Cancer Society": {
   "status": "not_found",
@@ -8636,7 +8634,7 @@
   "url": "https://www.york.ca/york-region/careers",
   "via": "careers page found from the website",
   "site": "https://www.york.ca",
-  "checked": "2026-12-19T15:28:41.341Z"
+  "checked": "2026-12-20T15:42:04.673Z"
  },
  "RSM Canada": {
   "status": "not_found",
@@ -8648,7 +8646,7 @@
  "Quantiphi Canada": {
   "status": "retry",
   "site": "https://quantiphi.com/",
-  "checked": "2026-12-19T15:29:10.891Z"
+  "checked": "2026-12-20T15:43:03.918Z"
  },
  "Clark Builders": {
   "status": "check_page",
@@ -8676,14 +8674,14 @@
   "url": "https://interimjobs.kornferry.com/jobs/search",
   "via": "careers page found from the website",
   "site": "https://www.kornferry.com/",
-  "checked": "2026-12-19T15:28:52.849Z"
+  "checked": "2026-12-20T15:42:20.509Z"
  },
  "ICES (Institute for Clinical Evaluative Sciences)": {
   "status": "found",
   "url": "https://ices.bamboohr.com/jobs",
   "via": "job board found from the website",
   "site": "http://www.ices.on.ca",
-  "checked": "2026-12-19T15:28:45.426Z"
+  "checked": "2026-12-20T15:42:21.184Z"
  },
  "FirstService": {
   "status": "not_found",
@@ -8739,7 +8737,7 @@
   "url": "https://careers.loreal.com/en",
   "via": "careers page found from the website",
   "site": "http://www.loreal.com",
-  "checked": "2026-12-19T15:28:44.570Z"
+  "checked": "2026-12-20T15:42:27.905Z"
  },
  "SOTI": {
   "status": "not_found",
@@ -8753,14 +8751,14 @@
   "url": "https://jobs.nfb.ca/jobs",
   "via": "careers page found from the website",
   "site": "https://nfb.ca/",
-  "checked": "2026-12-19T15:28:48.324Z"
+  "checked": "2026-12-20T15:42:35.789Z"
  },
  "VCA Canada": {
   "status": "found",
   "url": "https://mvh.wd115.myworkdayjobs.com/Careers",
   "via": "job board found from the website",
   "site": "https://vcacanada.com/",
-  "checked": "2026-12-19T15:33:28.059Z"
+  "checked": "2026-12-20T15:46:18.557Z"
  },
  "Université du Québec à Trois-Rivières": {
   "status": "not_found",
@@ -8772,7 +8770,7 @@
  "Providence Health Care": {
   "status": "retry",
   "site": "https://www.providencehealthcare.org/",
-  "checked": "2026-12-19T15:29:29.291Z"
+  "checked": "2026-12-20T15:42:33.179Z"
  },
  "National Arts Centre": {
   "status": "not_found",
@@ -8786,7 +8784,7 @@
   "url": "https://www.trentu.ca/humanresources/employment-opportunities",
   "via": "careers page found from the website",
   "site": "https://www.trentu.ca/",
-  "checked": "2026-12-19T15:29:08.161Z"
+  "checked": "2026-12-20T15:42:18.803Z"
  },
  "Kwantlen Polytechnic University": {
   "status": "check_page",
@@ -8800,7 +8798,7 @@
   "url": "https://lethpolytech.peopleadmin.ca/postings/search",
   "via": "careers page found from the website",
   "site": "http://www.lethbridgecollege.ca/",
-  "checked": "2026-12-19T15:29:10.379Z"
+  "checked": "2026-12-20T15:41:48.187Z"
  },
  "Université de Saint-Boniface": {
   "status": "not_found",
@@ -8828,7 +8826,7 @@
   "url": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/jobSearch?org=GRANTTHORNTON&cws=57",
   "via": "job board found from the website",
   "site": "https://www.doanegrantthornton.ca/",
-  "checked": "2026-12-19T15:28:52.337Z"
+  "checked": "2026-12-20T15:41:46.660Z"
  },
  "Teck Resources": {
   "status": "check_page",
@@ -8847,26 +8845,26 @@
  "Manitoba Public Insurance": {
   "status": "retry",
   "site": "http://www.mpi.mb.ca/",
-  "checked": "2026-12-19T15:29:06.280Z"
+  "checked": "2026-12-20T15:42:40.250Z"
  },
  "Dalhousie University": {
   "status": "found",
   "url": "https://dal.peopleadmin.ca/postings/search",
   "via": "careers page found from the website",
   "site": "https://www.dal.ca/",
-  "checked": "2026-12-19T15:28:29.780Z"
+  "checked": "2026-12-20T15:42:07.354Z"
  },
  "lululemon": {
   "status": "found",
   "url": "https://careers.lululemon.com/en_US/careers/SearchJobs",
   "via": "careers page found from the website",
   "site": "https://www.lululemon.com/",
-  "checked": "2026-12-19T15:28:36.761Z"
+  "checked": "2026-12-20T15:41:26.412Z"
  },
  "University of Ottawa": {
   "status": "retry",
   "site": "https://www.uottawa.ca/en",
-  "checked": "2026-12-19T15:29:10.043Z"
+  "checked": "2026-12-20T15:42:50.198Z"
  },
  "BC Public Service": {
   "status": "not_found",
@@ -8887,7 +8885,7 @@
   "url": "https://careers.horizonnb.ca/en/",
   "via": "careers page found from the website",
   "site": "http://en.horizonnb.ca",
-  "checked": "2026-12-19T15:28:30.840Z"
+  "checked": "2026-12-20T15:42:04.215Z"
  },
  "Bank of America Canada": {
   "status": "not_found",
@@ -8901,26 +8899,26 @@
   "url": "https://bdc.wd10.myworkdayjobs.com/en-US/BDC_Careers",
   "via": "job board found from the website",
   "site": "http://www.bdc.ca/en/home.htm",
-  "checked": "2026-12-19T15:28:41.251Z"
+  "checked": "2026-12-20T15:42:06.331Z"
  },
  "Envision Financial (First West)": {
   "status": "found",
   "url": "https://fa-eomj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
   "via": "job board found from the website",
   "site": "https://www.trucooperativebank.ca/envision-financial/personal",
-  "checked": "2026-12-19T15:28:26.208Z"
+  "checked": "2026-12-20T15:41:42.286Z"
  },
  "Pacific Blue Cross": {
   "status": "found",
   "url": "https://www.brainhunter.com/frontoffice/enterSeekerHomeAction.do?sitecode=pl527",
   "via": "careers page found from the website",
   "site": "https://www.pac.bluecross.ca",
-  "checked": "2026-12-19T15:28:58.633Z"
+  "checked": "2026-12-20T15:42:10.193Z"
  },
  "GE HealthCare Canada": {
   "status": "retry",
   "site": "https://www.gehealthcare.com/en-ca",
-  "checked": "2026-12-19T15:29:31.281Z"
+  "checked": "2026-12-20T15:42:55.442Z"
  },
  "Bunge Canada": {
   "status": "not_found",
@@ -8934,14 +8932,14 @@
   "url": "https://jobs.scotiabank.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.scotiawealthmanagement.com",
-  "checked": "2026-12-19T15:29:07.399Z"
+  "checked": "2026-12-20T15:42:14.268Z"
  },
  "Kinectrics": {
   "status": "found",
   "url": "https://careers.kinectrics.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.kinectrics.com/pages/home.aspx",
-  "checked": "2026-12-19T15:28:40.812Z"
+  "checked": "2026-12-20T15:42:02.022Z"
  },
  "FGF Brands": {
   "status": "not_found",
@@ -8969,7 +8967,7 @@
   "url": "https://jobs.domtar.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.domtar.com/",
-  "checked": "2026-12-19T15:28:37.261Z"
+  "checked": "2026-12-20T15:41:33.567Z"
  },
  "Dell Technologies Canada": {
   "status": "not_found",
@@ -8983,14 +8981,14 @@
   "url": "https://carrieres-careers.quebecor.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.freedommobile.ca/en-CA",
-  "checked": "2026-12-19T15:29:01.639Z"
+  "checked": "2026-12-20T15:41:39.722Z"
  },
  "Staples Canada": {
   "status": "found",
   "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesCanada",
   "via": "job board found from the website",
   "site": "https://www.staples.ca/",
-  "checked": "2026-12-19T15:29:05.652Z"
+  "checked": "2026-12-20T15:42:28.626Z"
  },
  "Carrier Canada": {
   "status": "not_found",
@@ -9004,7 +9002,7 @@
   "url": "https://careers.seaway.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.greatlakes-seaway.com/en/",
-  "checked": "2026-12-19T15:28:33.658Z"
+  "checked": "2026-12-20T15:41:51.114Z"
  },
  "ServiceOntario": {
   "status": "not_found",
@@ -9018,7 +9016,7 @@
   "url": "https://jobs.lever.co/kepler",
   "via": "job board found from the website",
   "site": "http://keplercommunications.com/",
-  "checked": "2026-12-19T15:28:42.942Z"
+  "checked": "2026-12-20T15:41:37.514Z"
  },
  "Tesla Canada": {
   "status": "not_found",
@@ -9060,7 +9058,7 @@
   "url": "https://www.durham.ca/regional-government/careers-and-volunteering/",
   "via": "careers page found from the website",
   "site": "http://www.durham.ca/",
-  "checked": "2026-12-19T15:29:05.436Z"
+  "checked": "2026-12-20T15:42:12.931Z"
  },
  "Toronto Public Health": {
   "status": "not_found",
@@ -9088,7 +9086,7 @@
   "url": "https://www.cambridge.ca/mayor-city-council-government/careers/current-opportunities/",
   "via": "careers page found from the website",
   "site": "http://www.cambridge.ca/",
-  "checked": "2026-12-19T15:28:46.348Z"
+  "checked": "2026-12-20T15:41:52.958Z"
  },
  "Humber River Health": {
   "status": "not_found",
@@ -9126,9 +9124,11 @@
   "checked": "2026-12-15T08:01:25.383Z"
  },
  "Brookfield Corporation": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://brookfield.wd5.myworkdayjobs.com/brookfield",
+  "via": "job board found from the website",
   "site": "https://www.brookfield.com/",
-  "checked": "2026-12-19T15:29:24.494Z"
+  "checked": "2026-12-20T15:42:36.838Z"
  },
  "Morningstar Canada": {
   "status": "not_found",
@@ -9149,7 +9149,7 @@
   "url": "https://careers.freeagent.com/",
   "via": "careers page found from the website",
   "site": "https://www.freeagent.com/",
-  "checked": "2026-12-19T15:28:54.495Z"
+  "checked": "2026-12-20T15:42:23.680Z"
  },
  "XWP": {
   "status": "not_found",
@@ -9163,7 +9163,7 @@
   "url": "https://wcap.wd10.myworkdayjobs.com/Whitecap_Careers",
   "via": "job board found from the website",
   "site": "http://www.wcap.ca",
-  "checked": "2026-12-19T15:28:39.513Z"
+  "checked": "2026-12-20T15:42:17.503Z"
  },
  "Publicis Groupe": {
   "status": "not_found",
@@ -9177,7 +9177,7 @@
   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?classificationInfos=&locationsFilter=&selectionProcessNumber=&officialLanguage=&title=&tab=2&search=Search%20jobs&department=42&departments=&log=false",
   "via": "careers page found from the website",
   "site": "http://www.crc.gc.ca/",
-  "checked": "2026-12-19T15:29:08.883Z"
+  "checked": "2026-12-20T15:41:46.840Z"
  },
  "McMillan LLP": {
   "status": "not_found",
@@ -9198,14 +9198,14 @@
   "url": "https://www.mhc.ab.ca/about-mhc/careers/current-openings",
   "via": "careers page found from the website",
   "site": "http://www.mhc.ab.ca/",
-  "checked": "2026-12-19T15:29:09.396Z"
+  "checked": "2026-12-20T15:42:20.006Z"
  },
  "Cambrian College": {
   "status": "found",
   "url": "https://gjobs.neogov.ca/careers/cambriancollege",
   "via": "careers page found from the website",
   "site": "https://cambriancollege.ca/",
-  "checked": "2026-12-19T15:29:09.433Z"
+  "checked": "2026-12-20T15:41:48.445Z"
  },
  "Cégep Limoilou": {
   "status": "not_found",
@@ -9226,7 +9226,7 @@
   "url": "https://www.aer.ca/about-aer/work-with-us",
   "via": "careers page found from the website",
   "site": "https://www.aer.ca/",
-  "checked": "2026-12-19T15:28:41.281Z"
+  "checked": "2026-12-20T15:41:41.078Z"
  },
  "City of Moncton": {
   "status": "not_found",
@@ -9254,7 +9254,7 @@
   "url": "https://wd3.myworkdaysite.com/en-US/recruiting/riotinto/RioTinto_Careers",
   "via": "job board found from the website",
   "site": "https://www.ironore.ca/",
-  "checked": "2026-12-19T15:28:46.736Z"
+  "checked": "2026-12-20T15:42:12.706Z"
  },
  "Crombie REIT": {
   "status": "not_found",
@@ -9268,7 +9268,7 @@
   "url": "https://www.algonet.com/careers/jobs/",
   "via": "careers page found from the website",
   "site": "http://www.algonet.com",
-  "checked": "2026-12-19T15:29:23.303Z"
+  "checked": "2026-12-20T15:42:47.959Z"
  },
  "Eli Lilly Canada": {
   "status": "not_found",
@@ -9287,14 +9287,14 @@
  "Shell Canada": {
   "status": "retry",
   "site": "https://www.shell.ca/",
-  "checked": "2026-12-19T15:29:46.821Z"
+  "checked": "2026-12-20T15:43:25.621Z"
  },
  "DLA Piper (Canada)": {
   "status": "found",
   "url": "https://careers.dlapiper.com/jobs/",
   "via": "careers page found from the website",
   "site": "http://www.dlapiper.com",
-  "checked": "2026-12-19T15:29:07.200Z"
+  "checked": "2026-12-20T15:41:46.428Z"
  },
  "International Development Research Centre (IDRC)": {
   "status": "not_found",
@@ -9322,7 +9322,7 @@
   "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=42&org=NYQEDG",
   "via": "job board found from the website",
   "site": "http://www.hec.ca/en/",
-  "checked": "2026-12-19T15:28:46.308Z"
+  "checked": "2026-12-20T15:41:49.785Z"
  },
  "Royal Roads University": {
   "status": "not_found",
@@ -9364,14 +9364,14 @@
   "url": "https://jobs.exxonmobil.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.exxonmobil.com/",
-  "checked": "2026-12-19T15:28:41.618Z"
+  "checked": "2026-12-20T15:41:40.179Z"
  },
  "City of Kitchener": {
   "status": "found",
   "url": "https://jobs.kitchener.ca/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.kitchener.ca",
-  "checked": "2026-12-19T15:28:45.284Z"
+  "checked": "2026-12-20T15:41:42.047Z"
  },
  "Gouvernement du Québec": {
   "status": "not_found",
@@ -9476,7 +9476,7 @@
   "url": "https://camosun.ca/admissions/how-apply",
   "via": "careers page found from the website",
   "site": "https://camosun.ca/",
-  "checked": "2026-12-19T15:28:47.302Z"
+  "checked": "2026-12-20T15:41:58.502Z"
  },
  "Workplace Safety and Prevention Services": {
   "status": "not_found",
@@ -9490,7 +9490,7 @@
   "url": "https://www.theglobeandmail.com/business/careers/management/article-improving-your-leadership-might-involve-increasing-your-toughness/",
   "via": "careers page found from the website",
   "site": "https://www.theglobeandmail.com/",
-  "checked": "2026-12-19T15:28:41.698Z"
+  "checked": "2026-12-20T15:42:06.795Z"
  },
  "Humania Assurance": {
   "status": "not_found",
@@ -9518,7 +9518,7 @@
   "url": "https://www.bccancer.bc.ca/careers",
   "via": "careers page found from the website",
   "site": "http://www.bccancer.bc.ca/",
-  "checked": "2026-12-19T15:29:04.970Z"
+  "checked": "2026-12-20T15:42:13.074Z"
  },
  "Environics Analytics": {
   "status": "not_found",
@@ -9551,12 +9551,12 @@
  "CT REIT": {
   "status": "retry",
   "site": "https://www.ctreit.com/English/home/default.aspx",
-  "checked": "2026-12-19T15:29:38.611Z"
+  "checked": "2026-12-20T15:42:13.645Z"
  },
  "Canadian Apartment Properties REIT (CAPREIT)": {
   "status": "retry",
   "site": "https://www.capreit.ca/",
-  "checked": "2026-12-19T15:29:02.252Z"
+  "checked": "2026-12-20T15:42:38.134Z"
  },
  "Onna": {
   "status": "not_found",
@@ -9661,7 +9661,7 @@
   "url": "https://genomecanada.bamboohr.com/careers",
   "via": "job board found from the website",
   "site": "http://www.genomecanada.ca/",
-  "checked": "2026-12-19T15:29:04.689Z"
+  "checked": "2026-12-20T15:42:12.264Z"
  },
  "Vancouver Fraser Port Authority": {
   "status": "not_found",
@@ -9682,7 +9682,7 @@
   "url": "https://kiewitcareers.kiewit.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.kiewit.com/",
-  "checked": "2026-12-19T15:28:50.644Z"
+  "checked": "2026-12-20T15:41:49.984Z"
  },
  "Baytex Energy": {
   "status": "not_found",
@@ -9710,7 +9710,7 @@
   "url": "https://jobs.lundinmining.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.lundinmining.com",
-  "checked": "2026-12-19T15:28:50.962Z"
+  "checked": "2026-12-20T15:42:11.859Z"
  },
  "Scarborough Health Network": {
   "status": "not_found",
@@ -9731,7 +9731,7 @@
   "url": "https://basf.jobs/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.basf.com",
-  "checked": "2026-12-19T15:28:45.341Z"
+  "checked": "2026-12-20T15:41:58.998Z"
  },
  "Sophos Canada": {
   "status": "not_found",
@@ -9752,7 +9752,7 @@
   "url": "https://algomau.ca/academics/experiential-learning/career-hub/job-boards/",
   "via": "careers page found from the website",
   "site": "http://www.algomau.ca/",
-  "checked": "2026-12-19T15:29:32.658Z"
+  "checked": "2026-12-20T15:42:42.973Z"
  },
  "University of the Fraser Valley": {
   "status": "not_found",
@@ -9780,7 +9780,7 @@
   "url": "https://ubc.wd10.myworkdayjobs.com/ubcfacultyjobs",
   "via": "job board found from the website",
   "site": "https://www.ubc.ca/",
-  "checked": "2026-12-19T15:28:30.059Z"
+  "checked": "2026-12-20T15:41:37.218Z"
  },
  "Canada Goose": {
   "status": "not_found",
@@ -9790,25 +9790,23 @@
   "checked": "2026-12-15T07:49:46.449Z"
  },
  "Ontario Health": {
-  "status": "found",
-  "url": "https://oh.wd3.myworkdayjobs.com/OH",
-  "via": "job board found from the website",
+  "status": "retry",
   "site": "https://www.ontariohealth.ca/",
-  "checked": "2026-12-19T15:29:41.871Z"
+  "checked": "2026-12-20T15:42:23.185Z"
  },
  "WorkplaceNL": {
   "status": "found",
   "url": "https://fa-etna-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "via": "job board found from the website",
   "site": "https://workplacenl.ca/",
-  "checked": "2026-12-19T15:30:40.624Z"
+  "checked": "2026-12-20T15:41:52.611Z"
  },
  "Lockheed Martin Canada": {
   "status": "found",
   "url": "https://lockheedmartin.eightfold.ai/careers?query=halifax&start=0&pid=996476346861&sort_by=relevance",
   "via": "careers page found from the website",
   "site": "https://www.lockheedmartin.com/en-ca/index.html",
-  "checked": "2026-12-19T15:28:32.258Z"
+  "checked": "2026-12-20T15:41:51.693Z"
  },
  "City of Charlottetown": {
   "status": "not_found",
@@ -9820,7 +9818,7 @@
  "Biogen Canada": {
   "status": "retry",
   "site": "https://www.biogen.com/",
-  "checked": "2026-12-19T15:29:10.027Z"
+  "checked": "2026-12-20T15:42:32.777Z"
  },
  "Bayshore HealthCare": {
   "status": "not_found",
@@ -9841,14 +9839,14 @@
   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
   "via": "job board found from the website",
   "site": "https://www.oracle.com/",
-  "checked": "2026-12-19T15:29:59.821Z"
+  "checked": "2026-12-20T15:43:23.152Z"
  },
  "Nutanix Canada": {
   "status": "found",
   "url": "https://careers.nutanix.com/en/",
   "via": "careers page found from the website",
   "site": "http://www.nutanix.com/",
-  "checked": "2026-12-19T15:28:46.473Z"
+  "checked": "2026-12-20T15:41:52.215Z"
  },
  "CHU Sainte-Justine": {
   "status": "not_found",
@@ -9862,7 +9860,7 @@
   "url": "https://athabascau.acquiretm.com/home.aspx",
   "via": "careers page found from the website",
   "site": "https://www.athabascau.ca",
-  "checked": "2026-12-19T15:28:41.703Z"
+  "checked": "2026-12-20T15:42:12.047Z"
  },
  "Vizsla Silver": {
   "status": "not_found",
@@ -9890,7 +9888,7 @@
   "url": "https://www.unbc.ca/career-opportunities",
   "via": "careers page found from the website",
   "site": "https://www.unbc.ca/",
-  "checked": "2026-12-19T15:29:17.397Z"
+  "checked": "2026-12-20T15:42:11.277Z"
  },
  "Stanley Black & Decker Canada": {
   "status": "not_found",
@@ -9925,14 +9923,14 @@
   "url": "https://careers.hcltech.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.hcltech.com",
-  "checked": "2026-12-19T15:28:51.377Z"
+  "checked": "2026-12-20T15:42:14.381Z"
  },
  "Pan American Silver": {
   "status": "found",
   "url": "https://panamericansilver.com/careers/join-our-team/",
   "via": "careers page found from the website",
   "site": "https://panamericansilver.com/",
-  "checked": "2026-12-19T15:28:49.467Z"
+  "checked": "2026-12-20T15:41:49.989Z"
  },
  "Royal Canadian Mint": {
   "status": "not_found",
@@ -10000,7 +9998,7 @@
  "Samsung Electronics Canada": {
   "status": "retry",
   "site": "https://samsung.com/",
-  "checked": "2026-12-19T15:28:47.296Z"
+  "checked": "2026-12-20T15:42:21.368Z"
  },
  "Leith Wheeler": {
   "status": "check_page",
@@ -10014,7 +10012,7 @@
   "url": "https://careers.recoveryalberta.ca/",
   "via": "careers page found from the website",
   "site": "https://www.recoveryalberta.ca/",
-  "checked": "2026-12-19T15:29:04.672Z"
+  "checked": "2026-12-20T15:42:12.594Z"
  },
  "Revenu Québec": {
   "status": "not_found",
@@ -10049,7 +10047,7 @@
   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
   "via": "job board found from the website",
   "site": "https://www.legrand.ca/",
-  "checked": "2026-12-19T15:28:52.912Z"
+  "checked": "2026-12-20T15:42:10.688Z"
  },
  "ADP Canada": {
   "status": "not_found",
@@ -10070,7 +10068,7 @@
   "url": "https://www.calgary.ca/content/www/en/home/careers.html",
   "via": "careers page found from the website",
   "site": "https://www.calgary.ca/",
-  "checked": "2026-12-19T15:29:56.254Z"
+  "checked": "2026-12-20T15:43:48.258Z"
  },
  "Standards Council of Canada": {
   "status": "not_found",
@@ -10112,14 +10110,14 @@
   "url": "https://www.gghorg.ca/careers/",
   "via": "careers page found from the website",
   "site": "http://www.gghorg.ca/",
-  "checked": "2026-12-19T15:29:22.258Z"
+  "checked": "2026-12-20T15:42:12.047Z"
  },
  "Holland Bloorview Kids Rehabilitation Hospital": {
   "status": "found",
   "url": "https://hollandbloorview.ca/about-us/working-with-us/current-job-opportunities",
   "via": "careers page found from the website",
   "site": "http://www.hollandbloorview.ca/",
-  "checked": "2026-12-19T15:28:48.686Z"
+  "checked": "2026-12-20T15:41:49.475Z"
  },
  "LG Electronics Canada": {
   "status": "check_page",
@@ -10133,7 +10131,7 @@
   "url": "https://careers.k92mining.com/jobs/search",
   "via": "careers page found from the website",
   "site": "https://www.k92mining.com/",
-  "checked": "2026-12-19T15:29:08.010Z"
+  "checked": "2026-12-20T15:41:48.542Z"
  },
  "Cushman & Wakefield Canada": {
   "status": "not_found",
@@ -10147,14 +10145,14 @@
   "url": "https://ottawasafetycouncil.recruitee.com",
   "via": "job board found from the website",
   "site": "https://ottawa.ca/",
-  "checked": "2026-12-19T15:28:45.811Z"
+  "checked": "2026-12-20T15:41:42.314Z"
  },
  "Newfoundland Power": {
   "status": "found",
   "url": "https://apply.workable.com/newfoundlandpower",
   "via": "job board found from the company name",
   "site": "http://www.newfoundlandpower.com",
-  "checked": "2026-12-19T15:28:28.623Z"
+  "checked": "2026-12-20T15:41:35.851Z"
  },
  "Dollar Tree Canada": {
   "status": "check_page",
@@ -10166,7 +10164,7 @@
  "Vancouver Coastal Health": {
   "status": "retry",
   "site": "https://www.vch.ca/en",
-  "checked": "2026-12-19T15:29:26.556Z"
+  "checked": "2026-12-20T15:42:40.219Z"
  },
  "GardaWorld": {
   "status": "check_page",
@@ -10201,7 +10199,7 @@
   "url": "https://www.osc.ca/en/about-us/careers-osc",
   "via": "careers page found from the website",
   "site": "http://www.osc.gov.on.ca",
-  "checked": "2026-12-19T15:28:35.136Z"
+  "checked": "2026-12-20T15:41:47.852Z"
  },
  "Goodyear Canada": {
   "status": "not_found",
@@ -10213,21 +10211,21 @@
  "City of Guelph": {
   "status": "retry",
   "site": "https://guelph.ca/city-hall/mayor-and-council/city-council/",
-  "checked": "2026-12-19T15:29:10.456Z"
+  "checked": "2026-12-20T15:42:58.059Z"
  },
  "Royal Victoria Regional Health Centre": {
   "status": "found",
   "url": "https://www.rvh.on.ca/careers/why-join-rvh/",
   "via": "careers page found from the website",
   "site": "http://www.rvh.on.ca",
-  "checked": "2026-12-19T15:28:37.366Z"
+  "checked": "2026-12-20T15:42:25.495Z"
  },
  "Starbucks Canada": {
   "status": "found",
   "url": "https://careers.starbucks.ca/culture/",
   "via": "careers page found from the website",
   "site": "https://www.starbucks.ca/",
-  "checked": "2026-12-19T15:28:35.595Z"
+  "checked": "2026-12-20T15:41:33.853Z"
  },
  "Cadillac Fairview": {
   "status": "check_page",
@@ -10283,26 +10281,28 @@
   "url": "https://hr.ontariotechu.ca/working-at-ontario-tech/careers/index.php",
   "via": "careers page found from the website",
   "site": "http://www.uoit.ca",
-  "checked": "2026-12-19T15:28:51.949Z"
+  "checked": "2026-12-20T15:41:59.424Z"
  },
  "ABB Canada": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page",
+  "via": "job board found from the website",
   "site": "https://global.abb/",
-  "checked": "2026-12-19T15:29:57.518Z"
+  "checked": "2026-12-20T15:45:49.354Z"
  },
  "Chartwell Retirement Residences": {
   "status": "found",
   "url": "https://hcrw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/fr-CA/sites/CX_1001",
   "via": "job board found from the website",
   "site": "https://chartwell.com/fr/",
-  "checked": "2026-12-19T15:29:10.073Z"
+  "checked": "2026-12-20T15:42:20.006Z"
  },
  "CRH Canada": {
   "status": "found",
   "url": "https://jobs.crh.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "http://www.crh.com",
-  "checked": "2026-12-19T15:28:57.212Z"
+  "checked": "2026-12-20T15:42:30.928Z"
  },
  "College of Physicians and Surgeons of Ontario": {
   "status": "not_found",
@@ -10335,7 +10335,7 @@
  "Alberta Securities Commission": {
   "status": "retry",
   "site": "https://www.asc.ca/",
-  "checked": "2026-12-19T15:29:07.927Z"
+  "checked": "2026-12-20T15:42:43.136Z"
  },
  "A&W Canada": {
   "status": "check_page",
@@ -10356,7 +10356,7 @@
   "url": "https://jobs.volvogroup.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.volvogroup.com/en/",
-  "checked": "2026-12-19T15:28:41.100Z"
+  "checked": "2026-12-20T15:41:59.342Z"
  },
  "Manitoba Liquor & Lotteries": {
   "status": "not_found",
@@ -10370,7 +10370,7 @@
   "url": "https://careers.chevron.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B%22key%22:%22ALL%22,%22value%22:%22%22%7D]",
   "via": "careers page found from the website",
   "site": "https://www.chevron.com",
-  "checked": "2026-12-19T15:28:43.708Z"
+  "checked": "2026-12-20T15:41:46.782Z"
  },
  "City of Richmond": {
   "status": "not_found",
@@ -10405,7 +10405,7 @@
   "url": "https://careers.colliers.com/jobs?options=802&page=1",
   "via": "careers page found from the website",
   "site": "http://www.colliers.com",
-  "checked": "2026-12-19T15:29:04.202Z"
+  "checked": "2026-12-20T15:41:45.213Z"
  },
  "Heap": {
   "status": "not_found",
@@ -10447,20 +10447,12 @@
   "url": "https://quadreal.wd10.myworkdayjobs.com/quadreal",
   "via": "job board found from the website",
   "site": "https://quadreal.com/",
-  "checked": "2026-12-19T15:28:38.160Z"
- },
- "Skillshare": {
-  "status": "found",
-  "url": "https://apply.workable.com/skillshare",
-  "via": "job board found from the company name",
-  "checked": "2026-12-19T15:28:47.831Z"
+  "checked": "2026-12-20T15:42:27.831Z"
  },
  "Dentons Canada": {
-  "status": "found",
-  "url": "https://apply.workable.com/dentons-europe",
-  "via": "job board found from the website",
+  "status": "retry",
   "site": "https://www.dentons.com/en/",
-  "checked": "2026-12-19T15:29:08.490Z"
+  "checked": "2026-12-20T15:43:25.027Z"
  },
  "High Liner Foods": {
   "status": "check_page",
@@ -10474,14 +10466,14 @@
   "url": "https://iadyup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "via": "job board found from the website",
   "site": "https://www.thp.ca/Pages/Home.aspx",
-  "checked": "2026-12-19T15:28:47.168Z"
+  "checked": "2026-12-20T15:42:24.893Z"
  },
  "The Co-operators": {
   "status": "found",
   "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3",
   "via": "job board found from the website",
   "site": "https://www.cooperators.ca/",
-  "checked": "2026-12-19T15:28:28.826Z"
+  "checked": "2026-12-20T15:41:38.593Z"
  },
  "Grand River Hospital": {
   "status": "not_found",
@@ -10494,14 +10486,12 @@
   "status": "found",
   "url": "https://apply.workable.com/nuvei",
   "via": "job board found from the company name",
-  "checked": "2026-12-19T15:28:31.504Z"
+  "checked": "2026-12-20T15:41:35.332Z"
  },
  "Tiger Analytics Canada": {
-  "status": "found",
-  "url": "https://apply.workable.com/tiger-analytics/j/895E3BB8CB",
-  "via": "job board found from the website",
+  "status": "retry",
   "site": "https://www.tigeranalytics.com/",
-  "checked": "2026-12-19T15:28:44.933Z"
+  "checked": "2026-12-20T15:43:19.822Z"
  },
  "ConocoPhillips Canada": {
   "status": "not_found",
@@ -10511,16 +10501,18 @@
   "checked": "2026-12-15T07:52:26.048Z"
  },
  "DBRS Morningstar": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://morningstar.wd5.myworkdayjobs.com/MorningstarDBRS",
+  "via": "job board found from the website",
   "site": "http://dbrs.morningstar.com/",
-  "checked": "2026-12-19T15:29:19.832Z"
+  "checked": "2026-12-20T15:45:36.751Z"
  },
  "Visa Canada": {
   "status": "found",
   "url": "https://visa.wd5.myworkdayjobs.com/Visa",
   "via": "job board found from the website",
   "site": "https://corporate.visa.com/",
-  "checked": "2026-12-19T15:28:55.190Z"
+  "checked": "2026-12-20T15:41:35.146Z"
  },
  "SC Johnson Canada": {
   "status": "not_found",
@@ -10534,7 +10526,7 @@
   "url": "",
   "site": "http://www.finning.com/",
   "note": "Careers page not found on the website - add a careers link",
-  "checked": "2026-12-13T02:01:55.878Z"
+  "checked": "2026-12-20T15:42:32.180Z"
  },
  "General Mills Canada": {
   "status": "not_found",
@@ -10548,7 +10540,7 @@
   "url": "https://pitneybowes.wd1.myworkdayjobs.com/en-US/PBCareers",
   "via": "job board found from the website",
   "site": "https://www.pitneybowes.com/ca/en",
-  "checked": "2026-12-19T15:29:16.584Z"
+  "checked": "2026-12-20T15:41:49.386Z"
  },
  "Boeing Canada": {
   "status": "not_found",
@@ -10560,12 +10552,12 @@
  "Agropur": {
   "status": "retry",
   "site": "https://www.agropur.com/fr",
-  "checked": "2026-12-19T15:29:36.065Z"
+  "checked": "2026-12-20T15:42:09.219Z"
  },
  "Brookfield Asset Management": {
   "status": "retry",
   "site": "https://bam.brookfield.com/",
-  "checked": "2026-12-19T15:28:34.850Z"
+  "checked": "2026-12-20T15:42:30.403Z"
  },
  "Northbridge Financial": {
   "status": "not_found",
@@ -10591,17 +10583,17 @@
  "LCBO": {
   "status": "retry",
   "site": "http://www.lcbo.ca/",
-  "checked": "2026-12-19T15:28:46.041Z"
+  "checked": "2026-12-20T15:42:31.942Z"
  },
  "TMX Group": {
   "status": "retry",
   "site": "https://www.tmx.com/",
-  "checked": "2026-12-19T15:29:28.951Z"
+  "checked": "2026-12-20T15:42:31.375Z"
  },
  "Barclays Canada": {
   "status": "retry",
   "site": "https://home.barclays/",
-  "checked": "2026-12-19T15:29:10.214Z"
+  "checked": "2026-12-20T15:42:50.152Z"
  },
  "Franklin Templeton Canada": {
   "status": "not_found",
@@ -10611,14 +10603,18 @@
   "checked": "2026-12-15T07:45:30.763Z"
  },
  "Access Credit Union": {
-  "status": "retry",
+  "status": "not_found",
+  "url": "",
   "site": "https://www.accesscu.ca",
-  "checked": "2026-12-19T15:29:15.738Z"
+  "note": "Careers page not found on the website - add a careers link",
+  "checked": "2026-12-20T15:43:04.016Z"
  },
  "AltaGas": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://wgl.wd5.myworkdayjobs.com/AltaGas",
+  "via": "job board found from the website",
   "site": "https://www.altagas.ca/",
-  "checked": "2026-12-19T15:28:54.947Z"
+  "checked": "2026-12-20T15:42:26.446Z"
  },
  "First Quantum Minerals": {
   "status": "not_found",
@@ -10644,14 +10640,14 @@
  "Giant Tiger": {
   "status": "retry",
   "site": "https://www.gianttiger.com/",
-  "checked": "2026-12-19T15:29:37.051Z"
+  "checked": "2026-12-20T15:42:46.801Z"
  },
  "Bristol Myers Squibb Canada": {
   "status": "found",
   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS",
   "via": "job board found from the website",
   "site": "https://www.bms.com/",
-  "checked": "2026-12-19T15:29:25.751Z"
+  "checked": "2026-12-20T15:41:37.232Z"
  },
  "TD Securities": {
   "status": "not_found",
@@ -10661,9 +10657,11 @@
   "checked": "2026-12-15T07:49:04.660Z"
  },
  "Clearpath Robotics": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation",
+  "via": "job board found from the website",
   "site": "http://www.clearpathrobotics.com/",
-  "checked": "2026-12-19T15:29:12.477Z"
+  "checked": "2026-12-20T15:42:01.226Z"
  },
  "Algonquin College": {
   "status": "not_found",
@@ -10677,26 +10675,26 @@
   "url": "https://apply.workable.com/mila-2",
   "via": "job board found from the website",
   "site": "https://mila.quebec/",
-  "checked": "2026-12-19T15:28:56.266Z"
+  "checked": "2026-12-20T15:41:32.124Z"
  },
  "ApplyBoard": {
-  "status": "found",
-  "url": "https://applyboard.wd3.myworkdayjobs.com/ApplyBoardNH",
-  "via": "job board found from the website",
+  "status": "retry",
   "site": "https://www.applyboard.com/",
-  "checked": "2026-12-19T15:29:31.859Z"
+  "checked": "2026-12-20T15:42:03.506Z"
  },
  "Alstom Canada": {
   "status": "found",
   "url": "https://jobsearch.alstom.com/services/rss/job/?locale=en_US&keywords=",
   "via": "job board found from the website",
   "site": "https://www.alstom.com/",
-  "checked": "2026-12-19T15:28:32.298Z"
+  "checked": "2026-12-20T15:41:52.217Z"
  },
  "Northern Trust Canada": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust",
+  "via": "job board found from the website",
   "site": "http://www.northerntrust.com/",
-  "checked": "2026-12-19T15:30:03.287Z"
+  "checked": "2026-12-20T15:46:59.022Z"
  },
  "Workday": {
   "status": "not_found",
@@ -10706,30 +10704,28 @@
   "checked": "2026-12-15T07:44:22.300Z"
  },
  "Choice Properties REIT": {
-  "status": "found",
-  "url": "https://myview.wd3.myworkdayjobs.com/Choice_Properties_REIT",
-  "via": "job board found from the website",
+  "status": "retry",
   "site": "http://www.choicereit.ca/",
-  "checked": "2026-12-19T15:29:20.104Z"
+  "checked": "2026-12-20T15:42:42.458Z"
  },
  "Saputo": {
   "status": "retry",
   "site": "https://www.saputo.com/",
-  "checked": "2026-12-19T15:29:30.267Z"
+  "checked": "2026-12-20T15:42:55.865Z"
  },
  "FactSet Canada": {
   "status": "found",
   "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers",
   "via": "job board found from the website",
   "site": "http://www.factset.com/",
-  "checked": "2026-12-19T15:29:08.267Z"
+  "checked": "2026-12-20T15:42:16.486Z"
  },
  "Expedia Group (Montreal)": {
   "status": "found",
   "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search",
   "via": "job board found from the website",
   "site": "https://www.expediagroup.com/",
-  "checked": "2026-12-19T15:28:38.528Z"
+  "checked": "2026-12-20T15:42:27.742Z"
  },
  "Semtech (Sierra Wireless)": {
   "status": "not_found",
@@ -10741,19 +10737,17 @@
  "Walmart Canada": {
   "status": "retry",
   "site": "https://www.walmartcanada.ca/",
-  "checked": "2026-12-19T15:30:09.379Z"
+  "checked": "2026-12-20T15:43:02.585Z"
  },
  "Manulife Bank": {
   "status": "retry",
   "site": "https://www.manulifebank.ca/personal-banking.html",
-  "checked": "2026-12-19T15:29:03.795Z"
+  "checked": "2026-12-20T15:42:46.277Z"
  },
  "BioVectra": {
-  "status": "found",
-  "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers",
-  "via": "job board found from the website",
+  "status": "retry",
   "site": "http://www.biovectra.com/",
-  "checked": "2026-12-19T15:29:02.041Z"
+  "checked": "2026-12-20T15:41:45.884Z"
  },
  "Diageo Canada": {
   "status": "not_found",
@@ -10772,7 +10766,7 @@
  "Canadian Tire Financial Services": {
   "status": "retry",
   "site": "http://www.ctfs.com",
-  "checked": "2026-12-19T15:29:15.447Z"
+  "checked": "2026-12-20T15:42:14.416Z"
  },
  "Moderna Canada": {
   "status": "not_found",
@@ -10784,22 +10778,24 @@
  "Cineplex": {
   "status": "retry",
   "site": "https://www.cineplex.com",
-  "checked": "2026-12-19T15:29:44.778Z"
+  "checked": "2026-12-20T15:43:00.767Z"
  },
  "McGill University": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://mcgill.wd3.myworkdayjobs.com/mcgill_careers",
+  "via": "job board found from the website",
   "site": "https://www.mcgill.ca/",
-  "checked": "2026-12-19T15:29:14.721Z"
+  "checked": "2026-12-20T15:42:55.345Z"
  },
  "Cogeco": {
   "status": "retry",
   "site": "https://www.cogeco.ca",
-  "checked": "2026-12-19T15:30:08.118Z"
+  "checked": "2026-12-20T15:43:39.003Z"
  },
  "Maple Leaf Sports & Entertainment (MLSE)": {
   "status": "retry",
   "site": "http://www.mlse.com/",
-  "checked": "2026-12-19T15:29:17.379Z"
+  "checked": "2026-12-20T15:43:04.960Z"
  },
  "Farm Credit Canada": {
   "status": "not_found",
@@ -10809,29 +10805,27 @@
   "checked": "2026-12-15T07:45:57.432Z"
  },
  "Foresters Financial": {
-  "status": "found",
-  "url": "https://foresters.wd3.myworkdayjobs.com/ForestersFinancialCareers",
-  "via": "job board found from the website",
+  "status": "retry",
   "site": "https://www.foresters.com/",
-  "checked": "2026-12-19T15:30:12.525Z"
+  "checked": "2026-12-20T15:42:09.654Z"
  },
  "Chase Payment Solutions Canada": {
   "status": "found",
   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
   "via": "job board found from the website",
   "site": "http://www.chasepaymentech.com/",
-  "checked": "2026-12-19T15:30:03.416Z"
+  "checked": "2026-12-20T15:43:04.639Z"
  },
  "AltaLink": {
   "status": "found",
   "url": "https://apply.workable.com/altalink",
   "via": "job board found from the company name",
-  "checked": "2026-12-19T15:28:41.796Z"
+  "checked": "2026-12-20T15:41:56.876Z"
  },
  "CSL Group": {
   "status": "retry",
   "site": "http://www.csl.ca/",
-  "checked": "2026-12-19T15:29:29.440Z"
+  "checked": "2026-12-20T15:42:24.543Z"
  },
  "Énergir": {
   "status": "not_found",
@@ -10852,12 +10846,14 @@
   "url": "https://kellyservices.wd503.myworkdayjobs.com/corporatecareers-kellyservices-com",
   "via": "job board found from the website",
   "site": "https://www.kellyservices.ca/en-ca/",
-  "checked": "2026-12-19T15:28:47.534Z"
+  "checked": "2026-12-20T15:41:48.826Z"
  },
  "PSB Boisjoli": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://rcgt.wd3.myworkdayjobs.com/fr-CA/External",
+  "via": "job board found from the website",
   "site": "https://www.rcgt.com/fr/nouvelles-communiques/raymond-chabot-grant-thornton-psb-boisjoli-alliance/",
-  "checked": "2026-12-19T15:29:34.301Z"
+  "checked": "2026-12-20T15:44:08.208Z"
  },
  "Nova Scotia Power": {
   "status": "not_found",
@@ -10874,15 +10870,17 @@
   "checked": "2026-12-18T16:15:54.365Z"
  },
  "Travelers Canada": {
-  "status": "retry",
+  "status": "found",
+  "url": "https://travelers.wd5.myworkdayjobs.com/External",
+  "via": "job board found from the website",
   "site": "https://www.travelerscanada.ca/",
-  "checked": "2026-12-19T15:29:15.709Z"
+  "checked": "2026-12-20T15:42:50.552Z"
  },
  "Toyota Canada Inc.": {
   "status": "found",
   "url": "https://toyota.wd503.myworkdayjobs.com/en-US/Toyota_CA",
   "via": "job board found from the website",
   "site": "http://www.toyota.ca/",
-  "checked": "2026-12-19T15:28:47.722Z"
+  "checked": "2026-12-20T15:42:10.816Z"
  }
 }
